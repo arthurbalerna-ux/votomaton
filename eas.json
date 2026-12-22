@@ -1,0 +1,33 @@
+{
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "autoIncrement": true,
+      "environment": "production",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://rmzldesagbottoerjhwx.supabase.co",
+        "EXPO_PUBLIC_NEWSLETTER": "false",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJtemxkZXNhZ2JvdHRvZXJqaHd4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0OTkxOTUsImV4cCI6MjExMzA3NTE5NX0.1oGsnQHkgr4KEwc28o6DB_-RHqKpaLqEXvYaay557dA",
+        "EXPO_PUBLIC_PRIVACY_URL": "https://gist.github.com/arthurbalerna-ux/e48ea3a107b5dba2eab69565605a8835",
+        "EXPO_PUBLIC_CONTACT_EMAIL": "noah.lugagne@free.fr"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6848859408",
+        "appleTeamId": "NGAU42SNSX"
+      }
+    }
+  },
+  "cli": {
+    "appVersionSource": "remote"
+  }
+}

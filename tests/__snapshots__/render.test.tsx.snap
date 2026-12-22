@@ -1,0 +1,2835 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Photomaton carré 1`] = `
+{
+  "children": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    "100 % PARODIQUE — PAS UN SONDAGE",
+                  ],
+                  "props": {
+                    "allowFontScaling": false,
+                    "style": {
+                      "color": "#FFFFFF",
+                      "fontFamily": "SpaceGrotesk_700Bold",
+                      "fontSize": 12,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignSelf": "stretch",
+                  "backgroundColor": "#14121F",
+                  "borderRadius": 6,
+                  "paddingVertical": 4,
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                "VOTOMATON",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 1,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 22,
+                  "lineHeight": 25,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                "Votomaton   ✦   VERDICT DU LABO",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 1,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 16,
+                  "lineHeight": 18,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [],
+                                  "props": {
+                                    "cx": 111,
+                                    "cy": 198,
+                                    "fill": "#14121F",
+                                    "rx": 78,
+                                    "ry": 9,
+                                  },
+                                  "type": "Ellipse",
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M75 162v26H57q-15 0-12 9h43v-35m47 0v34h44q0-12-24-11v-23",
+                                        "fill": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M53 125Q5 145 33 170M164 125q35 9 32-35",
+                                        "fill": "none",
+                                        "strokeWidth": 12,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFD60A",
+                                        "height": 143,
+                                        "rx": 19,
+                                        "width": 132,
+                                        "x": 43,
+                                        "y": 31,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFFFFF",
+                                        "height": 27,
+                                        "rx": 9,
+                                        "width": 110,
+                                        "x": 54,
+                                        "y": 41,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M68 54h54",
+                                        "strokeWidth": 7,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 147,
+                                        "cy": 54,
+                                        "fill": "#FF3D81",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M58 75v62m16-62v62m16-62v62m18-62v62m18-62v62m18-62v62m16-62v62",
+                                        "stroke": "#ECA205",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 127l39 6 25 36 26-36 41-6v37q0 12-15 12H58q-14 0-14-12Z",
+                                        "fill": "#FFFFFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "m81 132-12 13 36 27m29-40 12 13-34 27",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M139 156h19",
+                                        "stroke": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 94h130",
+                                        "strokeWidth": 10,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 80,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 85,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 88,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 136,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 141,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 144,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M92 124q15 32 33 0Z",
+                                        "fill": "#FF3D81",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M187 72V54h15v18l12 20q4 8-7 8h-25q-11 0-6-9Z",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 193,
+                                        "cy": 39,
+                                        "fill": "#2EE6A6",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 206,
+                                        "cy": 23,
+                                        "fill": "#2EE6A6",
+                                        "r": 4,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M23 17v29M9 32h28M8 80h18M17 71v18",
+                                        "stroke": "#14121F",
+                                      },
+                                      "type": "Path",
+                                    },
+                                  ],
+                                  "props": {
+                                    "origin": "110,110",
+                                    "rotation": -6,
+                                    "stroke": "#14121F",
+                                    "strokeLinecap": "round",
+                                    "strokeLinejoin": "round",
+                                    "strokeWidth": 5,
+                                  },
+                                  "type": "Group",
+                                },
+                              ],
+                              "props": {
+                                "height": 51.04,
+                                "viewBox": "0 0 220 220",
+                                "width": 51.04,
+                              },
+                              "type": "Svg",
+                            },
+                          ],
+                          "props": {
+                            "accessibilityLabel": "La cabine du savant fou",
+                            "accessible": true,
+                            "style": {
+                              "alignSelf": "center",
+                            },
+                          },
+                          "type": "View",
+                        },
+                      ],
+                      "props": {
+                        "style": {
+                          "transform": [
+                            {
+                              "rotate": "0deg",
+                            },
+                          ],
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FFD60A",
+                      "borderColor": "#14121F",
+                      "borderRadius": 10,
+                      "borderWidth": 2,
+                      "height": 58,
+                      "justifyContent": "center",
+                      "overflow": "hidden",
+                      "width": 58,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [],
+                                  "props": {
+                                    "cx": 111,
+                                    "cy": 198,
+                                    "fill": "#14121F",
+                                    "rx": 78,
+                                    "ry": 9,
+                                  },
+                                  "type": "Ellipse",
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M75 162v26H57q-15 0-12 9h43v-35m47 0v34h44q0-12-24-11v-23",
+                                        "fill": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M53 125Q5 145 33 170M164 125q35 9 32-35",
+                                        "fill": "none",
+                                        "strokeWidth": 12,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFD60A",
+                                        "height": 143,
+                                        "rx": 19,
+                                        "width": 132,
+                                        "x": 43,
+                                        "y": 31,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFFFFF",
+                                        "height": 27,
+                                        "rx": 9,
+                                        "width": 110,
+                                        "x": 54,
+                                        "y": 41,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M68 54h54",
+                                        "strokeWidth": 7,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 147,
+                                        "cy": 54,
+                                        "fill": "#FF3D81",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M58 75v62m16-62v62m16-62v62m18-62v62m18-62v62m18-62v62m16-62v62",
+                                        "stroke": "#ECA205",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 127l39 6 25 36 26-36 41-6v37q0 12-15 12H58q-14 0-14-12Z",
+                                        "fill": "#FFFFFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "m81 132-12 13 36 27m29-40 12 13-34 27",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M139 156h19",
+                                        "stroke": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 94h130",
+                                        "strokeWidth": 10,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 80,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 85,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 88,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 136,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 141,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 144,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M92 124q15 32 33 0Z",
+                                        "fill": "#FF3D81",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M187 72V54h15v18l12 20q4 8-7 8h-25q-11 0-6-9Z",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 193,
+                                        "cy": 39,
+                                        "fill": "#2EE6A6",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 206,
+                                        "cy": 23,
+                                        "fill": "#2EE6A6",
+                                        "r": 4,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M23 17v29M9 32h28M8 80h18M17 71v18",
+                                        "stroke": "#14121F",
+                                      },
+                                      "type": "Path",
+                                    },
+                                  ],
+                                  "props": {
+                                    "origin": "110,110",
+                                    "rotation": -6,
+                                    "stroke": "#14121F",
+                                    "strokeLinecap": "round",
+                                    "strokeLinejoin": "round",
+                                    "strokeWidth": 5,
+                                  },
+                                  "type": "Group",
+                                },
+                              ],
+                              "props": {
+                                "height": 51.04,
+                                "viewBox": "0 0 220 220",
+                                "width": 51.04,
+                              },
+                              "type": "Svg",
+                            },
+                          ],
+                          "props": {
+                            "accessibilityLabel": "La cabine du savant fou",
+                            "accessible": true,
+                            "style": {
+                              "alignSelf": "center",
+                            },
+                          },
+                          "type": "View",
+                        },
+                      ],
+                      "props": {
+                        "style": {
+                          "transform": [
+                            {
+                              "rotate": "-12deg",
+                            },
+                          ],
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#2EE6A6",
+                      "borderColor": "#14121F",
+                      "borderRadius": 10,
+                      "borderWidth": 2,
+                      "height": 58,
+                      "justifyContent": "center",
+                      "overflow": "hidden",
+                      "width": 58,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [],
+                                  "props": {
+                                    "cx": 111,
+                                    "cy": 198,
+                                    "fill": "#14121F",
+                                    "rx": 78,
+                                    "ry": 9,
+                                  },
+                                  "type": "Ellipse",
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M75 162v26H57q-15 0-12 9h43v-35m47 0v34h44q0-12-24-11v-23",
+                                        "fill": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M53 125Q5 145 33 170M164 125q35 9 32-35",
+                                        "fill": "none",
+                                        "strokeWidth": 12,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFD60A",
+                                        "height": 143,
+                                        "rx": 19,
+                                        "width": 132,
+                                        "x": 43,
+                                        "y": 31,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFFFFF",
+                                        "height": 27,
+                                        "rx": 9,
+                                        "width": 110,
+                                        "x": 54,
+                                        "y": 41,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M68 54h54",
+                                        "strokeWidth": 7,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 147,
+                                        "cy": 54,
+                                        "fill": "#FF3D81",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M58 75v62m16-62v62m16-62v62m18-62v62m18-62v62m18-62v62m16-62v62",
+                                        "stroke": "#ECA205",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 127l39 6 25 36 26-36 41-6v37q0 12-15 12H58q-14 0-14-12Z",
+                                        "fill": "#FFFFFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "m81 132-12 13 36 27m29-40 12 13-34 27",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M139 156h19",
+                                        "stroke": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 94h130",
+                                        "strokeWidth": 10,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 80,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 85,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 88,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 136,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 141,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 144,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M92 124q15 32 33 0Z",
+                                        "fill": "#FF3D81",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M187 72V54h15v18l12 20q4 8-7 8h-25q-11 0-6-9Z",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 193,
+                                        "cy": 39,
+                                        "fill": "#2EE6A6",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 206,
+                                        "cy": 23,
+                                        "fill": "#2EE6A6",
+                                        "r": 4,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M23 17v29M9 32h28M8 80h18M17 71v18",
+                                        "stroke": "#14121F",
+                                      },
+                                      "type": "Path",
+                                    },
+                                  ],
+                                  "props": {
+                                    "origin": "110,110",
+                                    "rotation": -6,
+                                    "stroke": "#14121F",
+                                    "strokeLinecap": "round",
+                                    "strokeLinejoin": "round",
+                                    "strokeWidth": 5,
+                                  },
+                                  "type": "Group",
+                                },
+                              ],
+                              "props": {
+                                "height": 51.04,
+                                "viewBox": "0 0 220 220",
+                                "width": 51.04,
+                              },
+                              "type": "Svg",
+                            },
+                          ],
+                          "props": {
+                            "accessibilityLabel": "La cabine du savant fou",
+                            "accessible": true,
+                            "style": {
+                              "alignSelf": "center",
+                            },
+                          },
+                          "type": "View",
+                        },
+                      ],
+                      "props": {
+                        "style": {
+                          "transform": [
+                            {
+                              "rotate": "14deg",
+                            },
+                          ],
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FF3D81",
+                      "borderColor": "#14121F",
+                      "borderRadius": 10,
+                      "borderWidth": 2,
+                      "height": 58,
+                      "justifyContent": "center",
+                      "overflow": "hidden",
+                      "width": 58,
+                    },
+                  },
+                  "type": "View",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFF6E5",
+                  "borderColor": "#14121F",
+                  "borderRadius": 9,
+                  "borderWidth": 2,
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "padding": 5,
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                "Le labo dit 62 % · Éric Zemmour",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 1,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 22,
+                  "lineHeight": 25,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                "📜 Les Historiens du Buffet",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 1,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 16,
+                  "lineHeight": 18,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        "Éric Zemmour",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "DMSans_600SemiBold",
+                          "fontSize": 12,
+                          "lineHeight": 14,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "width": 140,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "props": {
+                        "style": {
+                          "backgroundColor": "#1B2A6B",
+                          "borderRadius": 8,
+                          "height": 8,
+                          "width": "62%",
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FFFFFF",
+                      "borderRadius": 8,
+                      "flex": 1,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    "62%",
+                  ],
+                  "props": {
+                    "adjustsFontSizeToFit": true,
+                    "allowFontScaling": false,
+                    "minimumFontScale": 0.55,
+                    "numberOfLines": 1,
+                    "style": {
+                      "color": "#14121F",
+                      "fontFamily": "BricolageGrotesque_800ExtraBold",
+                      "fontSize": 12,
+                      "lineHeight": 14,
+                      "maxWidth": 327,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "width": "97%",
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        "Nathalie Arthaud",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "DMSans_600SemiBold",
+                          "fontSize": 12,
+                          "lineHeight": 14,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "width": 140,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "props": {
+                        "style": {
+                          "backgroundColor": "#B3122E",
+                          "borderRadius": 8,
+                          "height": 8,
+                          "width": "18%",
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FFFFFF",
+                      "borderRadius": 8,
+                      "flex": 1,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    "18%",
+                  ],
+                  "props": {
+                    "adjustsFontSizeToFit": true,
+                    "allowFontScaling": false,
+                    "minimumFontScale": 0.55,
+                    "numberOfLines": 1,
+                    "style": {
+                      "color": "#14121F",
+                      "fontFamily": "BricolageGrotesque_800ExtraBold",
+                      "fontSize": 12,
+                      "lineHeight": 14,
+                      "maxWidth": 327,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "width": "97%",
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        "Marine Le Pen",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "DMSans_600SemiBold",
+                          "fontSize": 12,
+                          "lineHeight": 14,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "width": 140,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "props": {
+                        "style": {
+                          "backgroundColor": "#364FC7",
+                          "borderRadius": 8,
+                          "height": 8,
+                          "width": "11%",
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FFFFFF",
+                      "borderRadius": 8,
+                      "flex": 1,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    "11%",
+                  ],
+                  "props": {
+                    "adjustsFontSizeToFit": true,
+                    "allowFontScaling": false,
+                    "minimumFontScale": 0.55,
+                    "numberOfLines": 1,
+                    "style": {
+                      "color": "#14121F",
+                      "fontFamily": "BricolageGrotesque_800ExtraBold",
+                      "fontSize": 12,
+                      "lineHeight": 14,
+                      "maxWidth": 327,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "width": "97%",
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                "Tu parles de déclin en regardant le sapin. Le sapin clignote, indifférent.",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 2,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 15,
+                  "lineHeight": 17,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        "À ton tour de jouer !",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "BricolageGrotesque_800ExtraBold",
+                          "fontSize": 16,
+                          "lineHeight": 18,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                    {
+                      "children": [
+                        "🔍 Votomaton sur l’App Store",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "SpaceGrotesk_700Bold",
+                          "fontSize": 12,
+                          "lineHeight": 14,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "maxWidth": 231,
+                    },
+                  },
+                  "type": "View",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderRadius": 9,
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "padding": 4,
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    "100 % PARODIQUE — PAS UN SONDAGE",
+                  ],
+                  "props": {
+                    "allowFontScaling": false,
+                    "style": {
+                      "color": "#FFFFFF",
+                      "fontFamily": "SpaceGrotesk_700Bold",
+                      "fontSize": 12,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignSelf": "stretch",
+                  "backgroundColor": "#14121F",
+                  "borderRadius": 6,
+                  "paddingVertical": 4,
+                },
+              },
+              "type": "View",
+            },
+          ],
+          "props": {
+            "style": {
+              "alignItems": "center",
+              "flex": 1,
+              "justifyContent": "space-between",
+            },
+          },
+          "type": "View",
+        },
+      ],
+      "props": {
+        "style": {
+          "backgroundColor": "#FFD60A",
+          "height": 360,
+          "paddingBottom": 8,
+          "paddingHorizontal": 12,
+          "paddingTop": 8,
+          "width": 360,
+        },
+      },
+      "type": "View",
+    },
+  ],
+  "props": {},
+  "type": "",
+}
+`;
+
+exports[`Photomaton story 1`] = `
+{
+  "children": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    "100 % PARODIQUE — PAS UN SONDAGE",
+                  ],
+                  "props": {
+                    "allowFontScaling": false,
+                    "style": {
+                      "color": "#FFFFFF",
+                      "fontFamily": "SpaceGrotesk_700Bold",
+                      "fontSize": 12,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignSelf": "stretch",
+                  "backgroundColor": "#14121F",
+                  "borderRadius": 6,
+                  "paddingVertical": 4,
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                "VOTOMATON",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 1,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 22,
+                  "lineHeight": 25,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                "Votomaton   ✦   VERDICT DU LABO",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 1,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 16,
+                  "lineHeight": 18,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [],
+                                  "props": {
+                                    "cx": 111,
+                                    "cy": 198,
+                                    "fill": "#14121F",
+                                    "rx": 78,
+                                    "ry": 9,
+                                  },
+                                  "type": "Ellipse",
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M75 162v26H57q-15 0-12 9h43v-35m47 0v34h44q0-12-24-11v-23",
+                                        "fill": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M53 125Q5 145 33 170M164 125q35 9 32-35",
+                                        "fill": "none",
+                                        "strokeWidth": 12,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFD60A",
+                                        "height": 143,
+                                        "rx": 19,
+                                        "width": 132,
+                                        "x": 43,
+                                        "y": 31,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFFFFF",
+                                        "height": 27,
+                                        "rx": 9,
+                                        "width": 110,
+                                        "x": 54,
+                                        "y": 41,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M68 54h54",
+                                        "strokeWidth": 7,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 147,
+                                        "cy": 54,
+                                        "fill": "#FF3D81",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M58 75v62m16-62v62m16-62v62m18-62v62m18-62v62m18-62v62m16-62v62",
+                                        "stroke": "#ECA205",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 127l39 6 25 36 26-36 41-6v37q0 12-15 12H58q-14 0-14-12Z",
+                                        "fill": "#FFFFFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "m81 132-12 13 36 27m29-40 12 13-34 27",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M139 156h19",
+                                        "stroke": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 94h130",
+                                        "strokeWidth": 10,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 80,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 85,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 88,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 136,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 141,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 144,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M92 124q15 32 33 0Z",
+                                        "fill": "#FF3D81",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M187 72V54h15v18l12 20q4 8-7 8h-25q-11 0-6-9Z",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 193,
+                                        "cy": 39,
+                                        "fill": "#2EE6A6",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 206,
+                                        "cy": 23,
+                                        "fill": "#2EE6A6",
+                                        "r": 4,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M23 17v29M9 32h28M8 80h18M17 71v18",
+                                        "stroke": "#14121F",
+                                      },
+                                      "type": "Path",
+                                    },
+                                  ],
+                                  "props": {
+                                    "origin": "110,110",
+                                    "rotation": -6,
+                                    "stroke": "#14121F",
+                                    "strokeLinecap": "round",
+                                    "strokeLinejoin": "round",
+                                    "strokeWidth": 5,
+                                  },
+                                  "type": "Group",
+                                },
+                              ],
+                              "props": {
+                                "height": 74.8,
+                                "viewBox": "0 0 220 220",
+                                "width": 74.8,
+                              },
+                              "type": "Svg",
+                            },
+                          ],
+                          "props": {
+                            "accessibilityLabel": "La cabine du savant fou",
+                            "accessible": true,
+                            "style": {
+                              "alignSelf": "center",
+                            },
+                          },
+                          "type": "View",
+                        },
+                      ],
+                      "props": {
+                        "style": {
+                          "transform": [
+                            {
+                              "rotate": "0deg",
+                            },
+                          ],
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FFD60A",
+                      "borderColor": "#14121F",
+                      "borderRadius": 10,
+                      "borderWidth": 2,
+                      "height": 85,
+                      "justifyContent": "center",
+                      "overflow": "hidden",
+                      "width": 85,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [],
+                                  "props": {
+                                    "cx": 111,
+                                    "cy": 198,
+                                    "fill": "#14121F",
+                                    "rx": 78,
+                                    "ry": 9,
+                                  },
+                                  "type": "Ellipse",
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M75 162v26H57q-15 0-12 9h43v-35m47 0v34h44q0-12-24-11v-23",
+                                        "fill": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M53 125Q5 145 33 170M164 125q35 9 32-35",
+                                        "fill": "none",
+                                        "strokeWidth": 12,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFD60A",
+                                        "height": 143,
+                                        "rx": 19,
+                                        "width": 132,
+                                        "x": 43,
+                                        "y": 31,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFFFFF",
+                                        "height": 27,
+                                        "rx": 9,
+                                        "width": 110,
+                                        "x": 54,
+                                        "y": 41,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M68 54h54",
+                                        "strokeWidth": 7,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 147,
+                                        "cy": 54,
+                                        "fill": "#FF3D81",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M58 75v62m16-62v62m16-62v62m18-62v62m18-62v62m18-62v62m16-62v62",
+                                        "stroke": "#ECA205",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 127l39 6 25 36 26-36 41-6v37q0 12-15 12H58q-14 0-14-12Z",
+                                        "fill": "#FFFFFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "m81 132-12 13 36 27m29-40 12 13-34 27",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M139 156h19",
+                                        "stroke": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 94h130",
+                                        "strokeWidth": 10,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 80,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 85,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 88,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 136,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 141,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 144,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M92 124q15 32 33 0Z",
+                                        "fill": "#FF3D81",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M187 72V54h15v18l12 20q4 8-7 8h-25q-11 0-6-9Z",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 193,
+                                        "cy": 39,
+                                        "fill": "#2EE6A6",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 206,
+                                        "cy": 23,
+                                        "fill": "#2EE6A6",
+                                        "r": 4,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M23 17v29M9 32h28M8 80h18M17 71v18",
+                                        "stroke": "#14121F",
+                                      },
+                                      "type": "Path",
+                                    },
+                                  ],
+                                  "props": {
+                                    "origin": "110,110",
+                                    "rotation": -6,
+                                    "stroke": "#14121F",
+                                    "strokeLinecap": "round",
+                                    "strokeLinejoin": "round",
+                                    "strokeWidth": 5,
+                                  },
+                                  "type": "Group",
+                                },
+                              ],
+                              "props": {
+                                "height": 74.8,
+                                "viewBox": "0 0 220 220",
+                                "width": 74.8,
+                              },
+                              "type": "Svg",
+                            },
+                          ],
+                          "props": {
+                            "accessibilityLabel": "La cabine du savant fou",
+                            "accessible": true,
+                            "style": {
+                              "alignSelf": "center",
+                            },
+                          },
+                          "type": "View",
+                        },
+                      ],
+                      "props": {
+                        "style": {
+                          "transform": [
+                            {
+                              "rotate": "-12deg",
+                            },
+                          ],
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#2EE6A6",
+                      "borderColor": "#14121F",
+                      "borderRadius": 10,
+                      "borderWidth": 2,
+                      "height": 85,
+                      "justifyContent": "center",
+                      "overflow": "hidden",
+                      "width": 85,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [],
+                                  "props": {
+                                    "cx": 111,
+                                    "cy": 198,
+                                    "fill": "#14121F",
+                                    "rx": 78,
+                                    "ry": 9,
+                                  },
+                                  "type": "Ellipse",
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M75 162v26H57q-15 0-12 9h43v-35m47 0v34h44q0-12-24-11v-23",
+                                        "fill": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M53 125Q5 145 33 170M164 125q35 9 32-35",
+                                        "fill": "none",
+                                        "strokeWidth": 12,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFD60A",
+                                        "height": 143,
+                                        "rx": 19,
+                                        "width": 132,
+                                        "x": 43,
+                                        "y": 31,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "fill": "#FFFFFF",
+                                        "height": 27,
+                                        "rx": 9,
+                                        "width": 110,
+                                        "x": 54,
+                                        "y": 41,
+                                      },
+                                      "type": "Rect",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M68 54h54",
+                                        "strokeWidth": 7,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 147,
+                                        "cy": 54,
+                                        "fill": "#FF3D81",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M58 75v62m16-62v62m16-62v62m18-62v62m18-62v62m18-62v62m16-62v62",
+                                        "stroke": "#ECA205",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 127l39 6 25 36 26-36 41-6v37q0 12-15 12H58q-14 0-14-12Z",
+                                        "fill": "#FFFFFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "m81 132-12 13 36 27m29-40 12 13-34 27",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M139 156h19",
+                                        "stroke": "#3A2BFF",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M44 94h130",
+                                        "strokeWidth": 10,
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 80,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 85,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 88,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 136,
+                                            "cy": 94,
+                                            "fill": "#FFFFFF",
+                                            "r": 26,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 141,
+                                            "cy": 95,
+                                            "fill": "#14121F",
+                                            "r": 11,
+                                          },
+                                          "type": "Circle",
+                                        },
+                                        {
+                                          "children": [],
+                                          "props": {
+                                            "cx": 144,
+                                            "cy": 91,
+                                            "fill": "#FFFFFF",
+                                            "r": 3,
+                                            "stroke": "none",
+                                          },
+                                          "type": "Circle",
+                                        },
+                                      ],
+                                      "props": {},
+                                      "type": "Group",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M92 124q15 32 33 0Z",
+                                        "fill": "#FF3D81",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M187 72V54h15v18l12 20q4 8-7 8h-25q-11 0-6-9Z",
+                                        "fill": "#2EE6A6",
+                                      },
+                                      "type": "Path",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 193,
+                                        "cy": 39,
+                                        "fill": "#2EE6A6",
+                                        "r": 6,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "cx": 206,
+                                        "cy": 23,
+                                        "fill": "#2EE6A6",
+                                        "r": 4,
+                                      },
+                                      "type": "Circle",
+                                    },
+                                    {
+                                      "children": [],
+                                      "props": {
+                                        "d": "M23 17v29M9 32h28M8 80h18M17 71v18",
+                                        "stroke": "#14121F",
+                                      },
+                                      "type": "Path",
+                                    },
+                                  ],
+                                  "props": {
+                                    "origin": "110,110",
+                                    "rotation": -6,
+                                    "stroke": "#14121F",
+                                    "strokeLinecap": "round",
+                                    "strokeLinejoin": "round",
+                                    "strokeWidth": 5,
+                                  },
+                                  "type": "Group",
+                                },
+                              ],
+                              "props": {
+                                "height": 74.8,
+                                "viewBox": "0 0 220 220",
+                                "width": 74.8,
+                              },
+                              "type": "Svg",
+                            },
+                          ],
+                          "props": {
+                            "accessibilityLabel": "La cabine du savant fou",
+                            "accessible": true,
+                            "style": {
+                              "alignSelf": "center",
+                            },
+                          },
+                          "type": "View",
+                        },
+                      ],
+                      "props": {
+                        "style": {
+                          "transform": [
+                            {
+                              "rotate": "14deg",
+                            },
+                          ],
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FF3D81",
+                      "borderColor": "#14121F",
+                      "borderRadius": 10,
+                      "borderWidth": 2,
+                      "height": 85,
+                      "justifyContent": "center",
+                      "overflow": "hidden",
+                      "width": 85,
+                    },
+                  },
+                  "type": "View",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFF6E5",
+                  "borderColor": "#14121F",
+                  "borderRadius": 9,
+                  "borderWidth": 2,
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "padding": 5,
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                "Le labo dit 62 % · Éric Zemmour",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 1,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 22,
+                  "lineHeight": 25,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                "📜 Les Historiens du Buffet",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 1,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 16,
+                  "lineHeight": 18,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        "Éric Zemmour",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "DMSans_600SemiBold",
+                          "fontSize": 12,
+                          "lineHeight": 14,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "width": 140,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "props": {
+                        "style": {
+                          "backgroundColor": "#1B2A6B",
+                          "borderRadius": 8,
+                          "height": 8,
+                          "width": "62%",
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FFFFFF",
+                      "borderRadius": 8,
+                      "flex": 1,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    "62%",
+                  ],
+                  "props": {
+                    "adjustsFontSizeToFit": true,
+                    "allowFontScaling": false,
+                    "minimumFontScale": 0.55,
+                    "numberOfLines": 1,
+                    "style": {
+                      "color": "#14121F",
+                      "fontFamily": "BricolageGrotesque_800ExtraBold",
+                      "fontSize": 12,
+                      "lineHeight": 14,
+                      "maxWidth": 327,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "width": "97%",
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        "Nathalie Arthaud",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "DMSans_600SemiBold",
+                          "fontSize": 12,
+                          "lineHeight": 14,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "width": 140,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "props": {
+                        "style": {
+                          "backgroundColor": "#B3122E",
+                          "borderRadius": 8,
+                          "height": 8,
+                          "width": "18%",
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FFFFFF",
+                      "borderRadius": 8,
+                      "flex": 1,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    "18%",
+                  ],
+                  "props": {
+                    "adjustsFontSizeToFit": true,
+                    "allowFontScaling": false,
+                    "minimumFontScale": 0.55,
+                    "numberOfLines": 1,
+                    "style": {
+                      "color": "#14121F",
+                      "fontFamily": "BricolageGrotesque_800ExtraBold",
+                      "fontSize": 12,
+                      "lineHeight": 14,
+                      "maxWidth": 327,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "width": "97%",
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        "Marine Le Pen",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "DMSans_600SemiBold",
+                          "fontSize": 12,
+                          "lineHeight": 14,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "width": 140,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "props": {
+                        "style": {
+                          "backgroundColor": "#364FC7",
+                          "borderRadius": 8,
+                          "height": 8,
+                          "width": "11%",
+                        },
+                      },
+                      "type": "View",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "backgroundColor": "#FFFFFF",
+                      "borderRadius": 8,
+                      "flex": 1,
+                    },
+                  },
+                  "type": "View",
+                },
+                {
+                  "children": [
+                    "11%",
+                  ],
+                  "props": {
+                    "adjustsFontSizeToFit": true,
+                    "allowFontScaling": false,
+                    "minimumFontScale": 0.55,
+                    "numberOfLines": 1,
+                    "style": {
+                      "color": "#14121F",
+                      "fontFamily": "BricolageGrotesque_800ExtraBold",
+                      "fontSize": 12,
+                      "lineHeight": 14,
+                      "maxWidth": 327,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "width": "97%",
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                "Tu parles de déclin en regardant le sapin. Le sapin clignote, indifférent.",
+              ],
+              "props": {
+                "adjustsFontSizeToFit": true,
+                "allowFontScaling": false,
+                "minimumFontScale": 0.55,
+                "numberOfLines": 2,
+                "style": {
+                  "color": "#14121F",
+                  "fontFamily": "BricolageGrotesque_800ExtraBold",
+                  "fontSize": 15,
+                  "lineHeight": 17,
+                  "maxWidth": 327,
+                  "textAlign": "center",
+                },
+              },
+              "type": "Text",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        "À ton tour de jouer !",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "BricolageGrotesque_800ExtraBold",
+                          "fontSize": 16,
+                          "lineHeight": 18,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                    {
+                      "children": [
+                        "🔍 Votomaton sur l’App Store",
+                      ],
+                      "props": {
+                        "adjustsFontSizeToFit": true,
+                        "allowFontScaling": false,
+                        "minimumFontScale": 0.55,
+                        "numberOfLines": 1,
+                        "style": {
+                          "color": "#14121F",
+                          "fontFamily": "SpaceGrotesk_700Bold",
+                          "fontSize": 12,
+                          "lineHeight": 14,
+                          "maxWidth": 327,
+                          "textAlign": "center",
+                        },
+                      },
+                      "type": "Text",
+                    },
+                  ],
+                  "props": {
+                    "style": {
+                      "maxWidth": 231,
+                    },
+                  },
+                  "type": "View",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderRadius": 9,
+                  "flexDirection": "row",
+                  "gap": 9,
+                  "padding": 4,
+                },
+              },
+              "type": "View",
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    "100 % PARODIQUE — PAS UN SONDAGE",
+                  ],
+                  "props": {
+                    "allowFontScaling": false,
+                    "style": {
+                      "color": "#FFFFFF",
+                      "fontFamily": "SpaceGrotesk_700Bold",
+                      "fontSize": 12,
+                      "textAlign": "center",
+                    },
+                  },
+                  "type": "Text",
+                },
+              ],
+              "props": {
+                "style": {
+                  "alignSelf": "stretch",
+                  "backgroundColor": "#14121F",
+                  "borderRadius": 6,
+                  "paddingVertical": 4,
+                },
+              },
+              "type": "View",
+            },
+          ],
+          "props": {
+            "style": {
+              "alignItems": "center",
+              "flex": 1,
+              "justifyContent": "space-between",
+            },
+          },
+          "type": "View",
+        },
+      ],
+      "props": {
+        "style": {
+          "backgroundColor": "#FFD60A",
+          "height": 640,
+          "paddingBottom": 115,
+          "paddingHorizontal": 12,
+          "paddingTop": 85,
+          "width": 360,
+        },
+      },
+      "type": "View",
+    },
+  ],
+  "props": {},
+  "type": "",
+}
+`;

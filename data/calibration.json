@@ -1,0 +1,24 @@
+{
+ "offsets": {
+  "melenchon": 0.0325,
+  "arthaud": -0.0075,
+  "kazib": 0.0178,
+  "labib": -0.007,
+  "roussel": 0.0038,
+  "glucksmann": -0.0322,
+  "branco": -0.0341,
+  "polony": -0.0176,
+  "villepin": -0.0537,
+  "attal": -0.0318,
+  "philippe": -0.0015,
+  "retailleau": 0.0449,
+  "lisnard": 0.0347,
+  "lepen": 0.0203,
+  "zemmour": 0.0062,
+  "philippot": 0.0064,
+  "dupontaignan": 0.0189
+ },
+ "cap": 0.12,
+ "iterations": 60,
+ "note": "offsets d'équité (≤ ±0.12 sur une échelle d'affinité 0-1), calculés sur réponses aléatoires uniformes"
+}

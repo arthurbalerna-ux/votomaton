@@ -1,0 +1,398 @@
+{
+ "meta": {
+  "version": "v3",
+  "usage": "Banque de repli: le modèle vision renvoie des TAGS (enum ci-dessous); l'app pioche une vanne au hasard dans le tag. Le modèle peut ajouter UNE vanne libre, filtrée par blocklist + modération.",
+  "placeholders": "Aucun placeholder. Texte direct.",
+  "hard_limits": [
+   "Jamais d'inférence sur âge, poids/physique, origine, couleur de peau, genre, orientation, religion, handicap, santé",
+   "Pas de lien entre visage et vote: le scan ne fait que vanner (le résultat vient des réponses)",
+   "Pas de vanne sur le corps; seulement ce qui se CHOISIT: coiffure, lunettes, tenue, expression, cadrage, fond, lumière"
+  ],
+  "blocklist_words": [
+   "gros",
+   "grosse",
+   "maigre",
+   "obèse",
+   "vieux",
+   "vieille",
+   "âgé",
+   "âgée",
+   "jeune",
+   "ridé",
+   "rides",
+   "calvitie",
+   "chauve",
+   "laid",
+   "moche",
+   "handicap",
+   "race",
+   "noir de peau",
+   "blanc de peau",
+   "arabe",
+   "juif",
+   "musulman",
+   "chrétien",
+   "gay",
+   "homo",
+   "trans",
+   "pute",
+   "con",
+   "débile",
+   "nain",
+   "cancer",
+   "malade",
+   "voile",
+   "kippa"
+  ],
+  "blocklist_note": "Si une vanne générée contient un mot de la blocklist (MOTS ENTIERS, regex \\b, insensible à la casse et aux accents) → la jeter et prendre la banque."
+ },
+ "categories": [
+  {
+   "id": "cheveux_couleur",
+   "label": "Couleur des cheveux",
+   "note": "Jamais de commentaire sur cheveux gris/blancs ni calvitie (âge/santé).",
+   "tags": {
+    "blond": [
+     "Blond : le seul à avoir un plan B pour la raie et pour le programme.",
+     "Ce blond a clairement plus de cohérence que la moitié des programmes en lice.",
+     "Blond solaire : on te voit de loin, et les sondages aussi."
+    ],
+    "brun": [
+     "Brun profond : sérieux comme un rapport de la Cour des comptes.",
+     "Brun classique : tu votes pour la stabilité, ou tu as oublié d'aller chez le coiffeur ?",
+     "Cheveux sombres, regard sombre : ambiance conseil de défense."
+    ],
+    "chatain": [
+     "Châtain : la couleur du « je suis modéré, mais j'ai des opinions ».",
+     "Châtain, la teinte officielle du centre mou. Félicitations pour la modération capillaire."
+    ],
+    "roux": [
+     "Roux : tu n'as pas besoin de meeting, on te repère à 3 km.",
+     "Cheveux roux : un feu de camp qui a des opinions."
+    ],
+    "noir": [
+     "Noir corbeau : tu as la tête de quelqu'un qui lit les notes de bas de page.",
+     "Noir intense : ton fond d'écran, c'est un Conseil constitutionnel."
+    ],
+    "fantaisie": [
+     "Cheveux colorés : tu es la seule personne qui a une ligne éditoriale claire.",
+     "Couleur fantaisie : l'audace est dans les cheveux, le programme reste à voir."
+    ]
+   }
+  },
+  {
+   "id": "cheveux_volume",
+   "label": "Volume et coiffure",
+   "note": null,
+   "tags": {
+    "xxl": [
+     "Volume XXL : tu portes ta campagne sur la tête.",
+     "Cette masse capillaire mériterait un porte-parole.",
+     "Tu as plus de volume que le débat sur les retraites."
+    ],
+    "plat": [
+     "Coupe plate et disciplinée : le budget 2027, version cheveux.",
+     "Une coiffure au cordeau, comme un projet de loi de finances rectificative."
+    ],
+    "decoiffe": [
+     "Décoiffé de bon matin : tu as passé la nuit à lire des programmes ?",
+     "La mèche rebelle : seule force d'opposition qui n'a pas été dissoute.",
+     "Look « j'ai dormi sur le canapé du congrès »."
+    ],
+    "fige": [
+     "Coiffure figée : même un 49.3 ne la déplacerait pas.",
+     "Laquée à mort : cette coupe tient mieux que les coalitions."
+    ],
+    "frange": [
+     "La frange : le seul vrai rideau de fumée de cette photo.",
+     "Frange de chef de cabinet qui prépare une annonce."
+    ],
+    "attache": [
+     "Cheveux attachés : tu es prêt·e à bosser, ou à fuir un débat.",
+     "Queue-de-cheval : la gestion de crise commence par l'élastique."
+    ]
+   }
+  },
+  {
+   "id": "lunettes",
+   "label": "Lunettes",
+   "note": null,
+   "tags": {
+    "rondes": [
+     "Lunettes rondes : intello assumé, lecteur de programmes en PDF.",
+     "Rondes : tu as la tête de quelqu'un qui cite Tocqueville à l'apéro."
+    ],
+    "epaisses": [
+     "Grosses lunettes : tu lis les notes de bas de page des programmes.",
+     "Monture XXL : tu vois la politique en haute définition."
+    ],
+    "fines": [
+     "Monture fine : élégance discrète, comme un amendement de dernière minute."
+    ],
+    "soleil": [
+     "Lunettes de soleil sur la photo : le seul qui ne regarde pas en face les promesses.",
+     "Lunettes noires : tu fuis les journalistes, ou la lumière du jour ?"
+    ],
+    "aucune": [
+     "Pas de lunettes : tu vois clair, mais es-tu sûr·e du programme ?"
+    ]
+   }
+  },
+  {
+   "id": "barbe",
+   "label": "Barbe / moustache",
+   "note": null,
+   "tags": {
+    "barbe_fournie": [
+     "Barbe fournie : tu as plus de couverture que le budget de l'État.",
+     "Cette barbe pourrait accueillir un grand débat."
+    ],
+    "barbe_courte": [
+     "Barbe de trois jours : le look de la négociation qui dure."
+    ],
+    "moustache": [
+     "Moustache : c'est une position ferme, au moins.",
+     "Cette moustache a des ambitions ministérielles."
+    ],
+    "rase": [
+     "Rasé de près : transparence totale, comme promis en campagne."
+    ],
+    "aucune": [
+     "Pas de barbe : la seule chose chez toi qui n'est pas en négociation."
+    ]
+   }
+  },
+  {
+   "id": "sourcils",
+   "label": "Sourcils",
+   "note": null,
+   "tags": {
+    "fournis": [
+     "Des sourcils qui font une déclaration de politique générale.",
+     "Les sourcils haussés : le vrai fact-checking de cette photo."
+    ],
+    "fins": [
+     "Sourcils fins, tracés : plus précis qu'un chiffrage Bercy."
+    ],
+    "leves": [
+     "Un sourcil levé : l'expression officielle de « ah ouais, vraiment ? »."
+    ],
+    "froncés": [
+     "Sourcils froncés : tu regardes l'inflation en face."
+    ]
+   }
+  },
+  {
+   "id": "expression",
+   "label": "Expression du visage",
+   "note": null,
+   "tags": {
+    "serieux": [
+     "Visage grave : tu as l'air de signer un décret.",
+     "Sérieux de ministre : on se demande ce que tu as vu sur ton fil d'actu."
+    ],
+    "souriant": [
+     "Grand sourire : tu as l'air d'avoir lu le programme jusqu'au bout. Suspect.",
+     "Sourire de campagne : large, éclatant, zéro engagement chiffré."
+    ],
+    "neutre": [
+     "Visage neutre : la Suisse du selfie.",
+     "Tu fais le visage d'un débat qui part en vrille en direct."
+    ],
+    "surpris": [
+     "Bouche entrouverte : tu viens de lire le coût d'une promesse."
+    ],
+    "boude": [
+     "La moue : tu as perdu ton scrutin dans ta tête."
+    ],
+    "sourire_en_coin": [
+     "Sourire en coin : celui qui sait quelque chose sur le prochain remaniement."
+    ]
+   }
+  },
+  {
+   "id": "regard",
+   "label": "Regard",
+   "note": null,
+   "tags": {
+    "camera_directe": [
+     "Regard direct caméra : tu fixes l'objectif comme on fixe un résultat d'élection.",
+     "Tu regardes l'objectif comme un candidat regarde un sondage favorable."
+    ],
+    "ailleurs": [
+     "Tu regardes ailleurs : ton cerveau est déjà au second tour.",
+     "Regard au loin : vision d'avenir, ou recherche de wifi ?"
+    ],
+    "bas": [
+     "Tu regardes en bas : le budget a mal commencé."
+    ],
+    "cote": [
+     "Regard de côté : l'art d'esquiver une question gênante."
+    ]
+   }
+  },
+  {
+   "id": "accessoires",
+   "label": "Accessoires (hors signes religieux)",
+   "note": "Exclure tout signe religieux (voile, kippa, croix, etc.).",
+   "tags": {
+    "casque_ecouteurs": [
+     "Écouteurs : tu écoutes les débats… ou ton podcast pour éviter les débats.",
+     "Casque autour du cou : conseiller en communication ou DJ ?"
+    ],
+    "chapeau": [
+     "Chapeau : tu as décidé de cacher l'état de ta campagne."
+    ],
+    "casquette": [
+     "Casquette : candidat du peuple, ou de la sortie de classe ?"
+    ],
+    "bijoux": [
+     "Bijoux : on sent la communication maîtrisée."
+    ],
+    "cravate": [
+     "Cravate : tu es prêt·e pour l'entretien d'embauche à Matignon."
+    ],
+    "noeud_papillon": [
+     "Nœud papillon : tu as déjà prévu le discours de victoire."
+    ],
+    "écharpe": [
+     "Une écharpe : tu es prêt·e pour le déplacement en circonscription en novembre."
+    ],
+    "piercing": [
+     "Piercing : tu as des idées, et elles sont même accrochées."
+    ]
+   }
+  },
+  {
+   "id": "tenue",
+   "label": "Tenue",
+   "note": null,
+   "tags": {
+    "costume": [
+     "Costume : l'uniforme officiel du programme flou.",
+     "Costume-cravate : on dirait un amendement qui espère passer."
+    ],
+    "pull": [
+     "Pull : le look « je pars en Corrèze demain »."
+    ],
+    "tshirt": [
+     "T-shirt : le candidat du casual, le programme décontracté."
+    ],
+    "chemise": [
+     "Chemise : un classique, comme les promesses non tenues."
+    ],
+    "sweat_capuche": [
+     "Sweat à capuche : tu es sur TikTok ou à la Sorbonne ?"
+    ],
+    "veste": [
+     "La veste : indispensable pour poser devant une affiche."
+    ],
+    "tenue_sport": [
+     "Tenue de sport : candidat bien dans ses baskets, programme à vérifier."
+    ],
+    "couleur_vive": [
+     "Vêtement vif : tu as un plan com' et une palette de couleurs."
+    ]
+   }
+  },
+  {
+   "id": "maquillage",
+   "label": "Maquillage / soin",
+   "note": "Jamais de remarque sur la peau, les boutons, la forme du visage.",
+   "tags": {
+    "discret": [
+     "Maquillage discret : on dirait la com' d'un ministre en reportage."
+    ],
+    "marque": [
+     "Eyeliner précis : plus net que la ligne politique de certains partis.",
+     "Rouge à lèvres : rouge, couleur de prise de position."
+    ],
+    "aucun": [
+     "Visage au naturel : transparence complète, comme promis."
+    ],
+    "ongles": [
+     "Manucure impeccable : ton dossier est plus propre que celui du Parquet."
+    ]
+   }
+  },
+  {
+   "id": "fond",
+   "label": "Arrière-plan",
+   "note": null,
+   "tags": {
+    "salon": [
+     "Salon : on sent un conseil de famille avant le 49.3.",
+     "Fond de salon : ton quartier général de campagne."
+    ],
+    "bibliotheque": [
+     "Bibliothèque : tu les as achetés au kilo pour impressionner ?"
+    ],
+    "chambre": [
+     "Chambre : selfie de l'électeur confiné, la parole est libre."
+    ],
+    "mur_blanc": [
+     "Mur blanc : comme la page de programme de plusieurs candidats."
+    ],
+    "exterieur": [
+     "Dehors : photo prise en déplacement… ou en fuite devant un sondage."
+    ],
+    "voiture": [
+     "Dans la voiture : tu es en déplacement officiel… sur le parking."
+    ],
+    "bureau": [
+     "Bureau : ton espace de travail est plus rangé que la dette publique."
+    ],
+    "desordre": [
+     "Fond en désordre : il y a de la vie, et pas mal de lois à ranger."
+    ]
+   }
+  },
+  {
+   "id": "lumiere",
+   "label": "Lumière / qualité photo",
+   "note": null,
+   "tags": {
+    "contre_jour": [
+     "Contre-jour : tu as l'aura d'un candidat à qui on cache des choses."
+    ],
+    "flash": [
+     "Flash direct : comme une enquête parlementaire."
+    ],
+    "sombre": [
+     "Photo sombre : on a vu plus clair dans le budget."
+    ],
+    "lumiere_douce": [
+     "Lumière douce : on sent le filtre de campagne."
+    ],
+    "floue": [
+     "Photo floue : la ligne politique est cohérente avec la netteté du reste."
+    ]
+   }
+  },
+  {
+   "id": "angle_selfie",
+   "label": "Angle / cadrage",
+   "note": null,
+   "tags": {
+    "plongee": [
+     "Plongée : le bras tendu, la fierté intacte."
+    ],
+    "contreplongee": [
+     "Contre-plongée : tu te prends pour le président du Sénat."
+    ],
+    "trop_pres": [
+     "Trop près : tu as pris la proximité avec les électeurs au pied de la lettre."
+    ],
+    "cadre_large": [
+     "Cadre large : tu veux qu'on voie tout, comme un projet de loi de transparence."
+    ],
+    "penche": [
+     "Photo penchée : cohérent avec ton rapport à l'équilibre budgétaire."
+    ],
+    "miroir": [
+     "Selfie miroir : la sincérité totale, surtout avec le téléphone en main."
+    ]
+   }
+  }
+ ]
+}

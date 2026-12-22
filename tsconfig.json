@@ -1,0 +1,1 @@
+{"extends":"expo/tsconfig.base","compilerOptions":{"types":["jest","node"],"strict":true,"allowImportingTsExtensions":true},"include":["src/**/*","app/**/*","tests/**/*.tsx"]}

@@ -1,0 +1,66 @@
+{
+  "note": "Textes du 'scan' : parodie pseudo-scientifique. Purement décoratif. Aucune mesure n'est faite sur l'image : les valeurs des barres et les phrases sont tirées du même PRNG que le résultat (empreinte du fichier + réponses + relance). Ne jamais écrire qu'une mesure réelle a été faite.",
+  "lab_steps": [
+    "Étalonnage du regard de tonton…",
+    "Mesure de l'indice de mâchoire souverainiste…",
+    "Calcul du coefficient barbe-écolo…",
+    "Détection du taux de gilet jaune résiduel…",
+    "Analyse spectrale du sourire de meeting…",
+    "Dosage de la mauvaise foi latente…",
+    "Recherche de traces de tract dans la poche…",
+    "Évaluation du quotient 'je ne fais pas de politique mais'…",
+    "Contrôle du taux de nostalgie des années 80…",
+    "Vérification du niveau de fromage dans le sang…",
+    "Scan de l'aura de débat télévisé…",
+    "Lecture de la carte de fidélité du supermarché (symbolique)…",
+    "Mesure de la distance entre le sourcil et la conviction…",
+    "Calibration du rictus de fin de banquet…",
+    "Consultation de l'oracle du réveillon…",
+    "Appel à l'oncle Gérard pour confirmation…",
+    "Vérification : ce n'est pas un sondage… ✔",
+    "Tirage au sort très sérieux en cours…"
+  ],
+  "gauges": [
+    {
+      "id": "machoire_souverainiste",
+      "label": "Indice de mâchoire souverainiste"
+    },
+    {
+      "id": "barbe_ecolo",
+      "label": "Coefficient barbe-écolo"
+    },
+    {
+      "id": "gilet_jaune",
+      "label": "Taux de gilet jaune résiduel"
+    },
+    {
+      "id": "mauvaise_foi",
+      "label": "Mauvaise foi latente"
+    },
+    {
+      "id": "fromage",
+      "label": "Niveau de fromage dans le sang"
+    },
+    {
+      "id": "dispute",
+      "label": "Talent pour la dispute"
+    },
+    {
+      "id": "meeting",
+      "label": "Sourire de meeting"
+    },
+    {
+      "id": "tract",
+      "label": "Traces de tract"
+    }
+  ],
+  "gauge_rule": "Afficher 5 jauges tirées parmi la liste, valeurs 0-100 % issues du PRNG. Style laboratoire : barres qui se remplissent, bip, tampon 'ANALYSÉ'.",
+  "stamp": "ANALYSÉ PAR LE LABORATOIRE VOTOMATON",
+  "disclaimer_short": [
+    "100 % parodique. 0 % science.",
+    "Notre IA a un diplôme en carton.",
+    "Ce n'est pas un sondage, c'est une blague.",
+    "Ta tête ne vote pas. Elle pose, c'est tout."
+  ],
+  "disclaimer_long": "Votomaton est une parodie. Aucune analyse de ton visage n'est faite : le résultat est un tirage rigolo. Ton vote, c'est toi."
+}

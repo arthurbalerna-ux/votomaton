@@ -1,0 +1,67 @@
+{
+  "note": "Contenus marketing 'Votomaton a scanné les candidats'. Résultats ABSURDES et volontairement incohérents, écrits à la main, uniquement pour des personnalités politiques publiques. Toujours afficher 'SATIRE' et '100 % parodique — ce n'est pas un sondage' sur le visuel. Ne jamais présenter comme un résultat réel. Aucune photo de candidat : utiliser des silhouettes, des illustrations caricaturales originales (sans ressemblance trompeuse présentée comme réelle) ou le nom seul. Ne jamais inclure de célébrité non politique ni de particulier.",
+  "label": "SATIRE — 100 % parodique — ce n'est pas un sondage",
+  "items": [
+    {
+      "candidate": "Marine Le Pen",
+      "result": "62 % La France insoumise, 38 % … elle-même",
+      "caption": "Le laboratoire a parlé. Le laboratoire a peut-être bu."
+    },
+    {
+      "candidate": "Jean-Luc Mélenchon",
+      "result": "48 % Reconquête, 52 % hologramme",
+      "caption": "Même l'hologramme a un avis."
+    },
+    {
+      "candidate": "Éric Zemmour",
+      "result": "71 % Lutte ouvrière, 29 % manuel d'histoire",
+      "caption": "La reconquête a pris un virage."
+    },
+    {
+      "candidate": "Gabriel Attal",
+      "result": "55 % Les Ruches, 45 % start-up de sapins",
+      "caption": "Pivot détecté."
+    },
+    {
+      "candidate": "Édouard Philippe",
+      "result": "80 % patience, 20 % Horizons",
+      "caption": "Résultat dans trois ans."
+    },
+    {
+      "candidate": "Bruno Retailleau",
+      "result": "66 % Extrême centre, 34 % ordre dans le frigo",
+      "caption": "Le frigo est rangé. Le reste aussi."
+    },
+    {
+      "candidate": "Raphaël Glucksmann",
+      "result": "59 % Les Troubadours, 41 % note de lecture",
+      "caption": "Il a cité quelqu'un. Personne ne sait qui."
+    },
+    {
+      "candidate": "Francis Lalanne",
+      "result": "90 % refrain, 10 % bulletin",
+      "caption": "Le laboratoire a demandé un rappel."
+    },
+    {
+      "candidate": "Fabien Roussel",
+      "result": "77 % baguette, 23 % Parti communiste",
+      "caption": "Le pain a gagné."
+    },
+    {
+      "candidate": "David Lisnard",
+      "result": "64 % tableur, 36 % liberté",
+      "caption": "Le tableur a voté."
+    },
+    {
+      "candidate": "Sylvain Durif",
+      "result": "100 % cosmos",
+      "caption": "Hors cadre, comme prévu."
+    },
+    {
+      "candidate": "Teddy Riner",
+      "result": "99 % ippon, 1 % bulletin",
+      "caption": "Le laboratoire s'est incliné."
+    }
+  ],
+  "rule_balance": "Publier ces visuels par séries équilibrées : chaque série contient des candidats de toutes les familles, en nombre comparable, pour ne pas donner l'impression de cibler un camp."
+}
