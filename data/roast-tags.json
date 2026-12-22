@@ -1,0 +1,30 @@
+{
+  "note": "Tags Top 5 (#2 à #5) : emoji + 2 à 5 mots, stéréotype parodique, jamais le physique ni la vie privée.",
+  "tags": {
+    "arthaud": { "emoji": "📢", "tag": "Tract en boucle" },
+    "kazib": { "emoji": "✊", "tag": "AG permanente" },
+    "labib": { "emoji": "🚩", "tag": "Révolution du mardi" },
+    "melenchon": { "emoji": "🔥", "tag": "Mégaphone national" },
+    "glucksmann": { "emoji": "🌹", "tag": "Colloque au fromage" },
+    "roussel": { "emoji": "🥖", "tag": "Camembert d’abord" },
+    "batho": { "emoji": "🌱", "tag": "Compost militant" },
+    "attal": { "emoji": "🚀", "tag": "Pivot avant le café" },
+    "philippe": { "emoji": "🧭", "tag": "Patience olympique" },
+    "becht": { "emoji": "⚖️", "tag": "Extrême tiède" },
+    "villepin": { "emoji": "🎙️", "tag": "Discours de 40 min" },
+    "retailleau": { "emoji": "🥖", "tag": "Ordre dans le frigo" },
+    "lisnard": { "emoji": "🏗️", "tag": "Tableur libéral" },
+    "lepen": { "emoji": "🐓", "tag": "Chez nous, le gigot" },
+    "zemmour": { "emoji": "📜", "tag": "Cours d’histoire forcé" },
+    "philippot": { "emoji": "🇫🇷", "tag": "Sortie de parking" },
+    "dupontaignan": { "emoji": "🧍", "tag": "Debout depuis 2007" },
+    "asselineau": { "emoji": "📊", "tag": "Conférence de 3 h" },
+    "lalanne": { "emoji": "🎸", "tag": "Candidat karaoké" },
+    "branco": { "emoji": "🐝", "tag": "Dossier sous le bras" },
+    "polony": { "emoji": "📰", "tag": "Mais enfin !" },
+    "riner": { "emoji": "🥋", "tag": "Ippon républicain" },
+    "markovic": { "emoji": "🐾", "tag": "Le chat vote aussi" },
+    "durif": { "emoji": "⚡", "tag": "Hors cadre total" },
+    "autres_declares": { "emoji": "✍️", "tag": "500 signatures SVP" }
+  }
+}

@@ -1,0 +1,315 @@
+{
+ "meta": {
+  "version": "v3",
+  "count": 10,
+  "tone": "drôle à la surface, vraie analyse dessous : la formulation est blagueuse, les 4 réponses décrivent de vraies positions de programmes",
+  "ordering": "Chaque question propose 4 réponses ordonnées sur un axe (0 = 1re réponse, 3 = 4e). Les positions des candidats sont dans quiz-matrix.json.",
+  "shuffle_options_display": true,
+  "shuffle_note": "L'ordre d'affichage peut être mélangé à l'écran : toujours envoyer l'index d'origine (option_index) au calcul, jamais la position à l'écran.",
+  "skip_allowed": true,
+  "priority_toggle": "Étoile ⭐ par question : double le poids (x2). Optionnel.",
+  "never_collected": "Aucune réponse n'est rattachée à un compte, un email ou une photo."
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "index": 1,
+   "topic": "pouvoir_achat",
+   "label": "Pouvoir d'achat",
+   "prompt": "À la caisse, tu reposes le fromage. Quelle mesure tu défends ce soir à table ?",
+   "stake": "Salaires, prix, cotisations : qui paie la hausse du net ?",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Augmenter le SMIC et bloquer les prix essentiels",
+     "short": "SMIC et prix bloqués"
+    },
+    {
+     "option_index": 1,
+     "text": "Cibler les aides sur les factures et le carburant",
+     "short": "Aides ciblées"
+    },
+    {
+     "option_index": 2,
+     "text": "Réduire les cotisations pour augmenter le net",
+     "short": "Baisse des cotisations"
+    },
+    {
+     "option_index": 3,
+     "text": "Baisser les impôts et les charges sur le travail",
+     "short": "Moins de charges"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "index": 2,
+   "topic": "retraites",
+   "label": "Retraites",
+   "prompt": "Ton pot de départ est déjà au calendrier. Tu signes pour quelle règle ?",
+   "stake": "Âge légal, durée de cotisation, répartition vs capitalisation.",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Départ à 60 ans",
+     "short": "Retraite à 60 ans"
+    },
+    {
+     "option_index": 1,
+     "text": "Retour à 62 ans",
+     "short": "Retour à 62 ans"
+    },
+    {
+     "option_index": 2,
+     "text": "Ça dépend du métier et des années cotisées",
+     "short": "Âge modulé"
+    },
+    {
+     "option_index": 3,
+     "text": "65 ans et une part d’épargne retraite",
+     "short": "65 ans + capitalisation"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "index": 3,
+   "topic": "immigration",
+   "label": "Immigration",
+   "prompt": "Au dîner, quelqu’un lance le débat sur l’immigration. Quelle règle tu proposes ?",
+   "stake": "Régularisations, quotas, droit du sol, asile.",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Régulariser largement et faciliter la circulation",
+     "short": "Régularisation large"
+    },
+    {
+     "option_index": 1,
+     "text": "Régulariser sur critères et renforcer l’accueil",
+     "short": "Accueil encadré"
+    },
+    {
+     "option_index": 2,
+     "text": "Fixer des quotas et limiter le regroupement familial",
+     "short": "Quotas"
+    },
+    {
+     "option_index": 3,
+     "text": "Supprimer le droit du sol et les régularisations",
+     "short": "Rupture"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "index": 4,
+   "topic": "ecologie",
+   "label": "Écologie",
+   "prompt": "Ta voiture est trop vieille pour rouler en ville. Tu votes pour quoi ?",
+   "stake": "Planification, aides, marché ou fin des contraintes (ZFE, éolien, normes).",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Des règles strictes et un grand plan public",
+     "short": "Planification"
+    },
+    {
+     "option_index": 1,
+     "text": "Des aides pour changer de voiture ou prendre le train",
+     "short": "Investir et aider"
+    },
+    {
+     "option_index": 2,
+     "text": "Un prix du carbone et le libre choix des solutions",
+     "short": "Marché et techno"
+    },
+    {
+     "option_index": 3,
+     "text": "Supprimer les restrictions de circulation en ZFE",
+     "short": "Fin des contraintes"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "index": 5,
+   "topic": "nucleaire",
+   "label": "Énergie et nucléaire",
+   "prompt": "Tu dois alimenter ta ville, même les soirs de finale. Tu finances quoi ?",
+   "stake": "Sortie du nucléaire, EPR2, éolien, solaire.",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Uniquement des renouvelables à terme",
+     "short": "Sortie du nucléaire"
+    },
+    {
+     "option_index": 1,
+     "text": "Les centrales actuelles et davantage de renouvelables",
+     "short": "Sans nouveaux EPR"
+    },
+    {
+     "option_index": 2,
+     "text": "De nouveaux réacteurs et des renouvelables",
+     "short": "Mix nucléaire + renouvelables"
+    },
+    {
+     "option_index": 3,
+     "text": "Des réacteurs en priorité, sans nouvel éolien",
+     "short": "Tout nucléaire"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "index": 6,
+   "topic": "europe",
+   "label": "Europe",
+   "prompt": "La France perd un vote à Bruxelles. Tu fais quoi avec les règles du jeu ?",
+   "stake": "Intégration, souveraineté, désobéissance, sortie.",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Je renforce les décisions communes sans veto",
+     "short": "Fédéralisme"
+    },
+    {
+     "option_index": 1,
+     "text": "Je monte une alliance de pays volontaires",
+     "short": "Noyau dur de volontaires"
+    },
+    {
+     "option_index": 2,
+     "text": "Je renégocie pour faire primer le droit français",
+     "short": "Primauté nationale / renégociation"
+    },
+    {
+     "option_index": 3,
+     "text": "Je choisis la sortie de l’Union européenne",
+     "short": "Sortie"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "index": 7,
+   "topic": "securite",
+   "label": "Sécurité et justice",
+   "prompt": "Les rodéos reprennent en bas de chez toi à 2 h. Que demandes-tu à la réunion de quartier ?",
+   "stake": "Police, prisons, peines, prévention, justice des mineurs.",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Plus de prévention et un contrôle des interventions",
+     "short": "Prévention et contrôle"
+    },
+    {
+     "option_index": 1,
+     "text": "Davantage de policiers de proximité",
+     "short": "Police de proximité"
+    },
+    {
+     "option_index": 2,
+     "text": "L’exécution effective des peines courtes",
+     "short": "Peines appliquées"
+    },
+    {
+     "option_index": 3,
+     "text": "Des peines minimales sans aménagement",
+     "short": "Rupture pénale"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "index": 8,
+   "topic": "impots",
+   "label": "Impôts et patrimoine",
+   "prompt": "Tu hérites du château familial. Il manque juste le château. Quelle fiscalité tu défends ?",
+   "stake": "Taxe sur les hauts patrimoines, ISF, successions, impôts de production.",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Taxer fortement les grandes fortunes et plafonner les héritages",
+     "short": "Faire payer les riches"
+    },
+    {
+     "option_index": 1,
+     "text": "Protéger les petits héritages et taxer les gros patrimoines",
+     "short": "Impôt ciblé"
+    },
+    {
+     "option_index": 2,
+     "text": "Réduire les impôts sans changer ceux du patrimoine",
+     "short": "Baisse des impôts"
+    },
+    {
+     "option_index": 3,
+     "text": "Supprimer les droits de succession et réduire les dépenses",
+     "short": "Abolir successions"
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "index": 9,
+   "topic": "services_publics",
+   "label": "Services publics",
+   "prompt": "Après 4 h aux urgences, tu connais le distributeur par cœur. Quel budget tu votes ?",
+   "stake": "Postes de fonctionnaires, salaires, agences, économies.",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "Recruter largement et augmenter les salaires publics",
+     "short": "Embauches massives"
+    },
+    {
+     "option_index": 1,
+     "text": "Réaffecter des postes administratifs au terrain",
+     "short": "Réorganiser"
+    },
+    {
+     "option_index": 2,
+     "text": "Fusionner des agences et remplacer moins de départs",
+     "short": "Dégraisser"
+    },
+    {
+     "option_index": 3,
+     "text": "Réduire fortement les effectifs et les dépenses publiques",
+     "short": "Tronçonneuse"
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "index": 10,
+   "topic": "institutions",
+   "label": "Institutions",
+   "prompt": "Le pays est bloqué et le groupe WhatsApp aussi. À qui tu donnes le dernier mot ?",
+   "stake": "VIe République, référendums, RIC, ordonnances, contre-pouvoirs.",
+   "options": [
+    {
+     "option_index": 0,
+     "text": "À une assemblée qui réécrit la Constitution",
+     "short": "Nouvelle République"
+    },
+    {
+     "option_index": 1,
+     "text": "Aux citoyens qui déclenchent un référendum",
+     "short": "Démocratie directe (RIC)"
+    },
+    {
+     "option_index": 2,
+     "text": "Aux électeurs consultés par le gouvernement",
+     "short": "Référendums d'en haut"
+    },
+    {
+     "option_index": 3,
+     "text": "À un exécutif qui tranche par ordonnance",
+     "short": "Exécutif fort"
+    }
+   ]
+  }
+ ]
+}

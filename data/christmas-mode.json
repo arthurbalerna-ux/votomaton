@@ -1,0 +1,33 @@
+{
+  "note": "Mode Repas de Noël : photo de groupe. Aucune détection de visage. Le nombre de convives est saisi par l'utilisateur (2 à 12) ou fixé à 6 par défaut. Chaque convive reçoit un prénom/surnom saisi par l'utilisateur (sinon 'Convive 1', 'Convive 2'…). Case de consentement obligatoire pour toute la table, formulée avec humour.",
+  "consent_checkbox": "Tout le monde à table est d'accord pour se faire clasher (promis, on a demandé).",
+  "group_ranks": [
+    "Le/la plus susceptible de lancer le débat sur les retraites",
+    "Le/la roi/reine du 'de mon temps'",
+    "Le/la champion(ne) du 'je ne fais pas de politique mais…'",
+    "Le/la diplomate officiel(le) de la table",
+    "Le/la plus dangereux(se) avec un couteau à fromage",
+    "Le/la futur(e) président(e) du conseil de famille",
+    "Le/la plus susceptible de partir avant le dessert",
+    "Le/la maître(sse) du changement de sujet",
+    "Le/la gardien(ne) du dernier morceau de bûche"
+  ],
+  "spoil_title": "QUI VA GÂCHER LE RÉVEILLON ?",
+  "spoil_lines": [
+    "{name} va lancer le sujet des impôts pendant l'entrée. Bon courage.",
+    "{name} va expliquer à tout le monde comment voter. Personne n'a demandé.",
+    "{name} va dire « moi, je ne fais pas de politique » puis parler 40 minutes.",
+    "{name} va comparer la dinde à la situation du pays. La dinde n'a rien demandé.",
+    "{name} va sortir un article de journal sur son téléphone. Au milieu du fromage.",
+    "{name} va demander à chacun pour qui il vote. À voix haute.",
+    "{name} va rappeler une vieille dispute de 2014. Personne ne s'en souvenait.",
+    "{name} va proposer un débat. Tout le monde va proposer un digestif."
+  ],
+  "ranking_titles": [
+    "Classement officiel du réveillon",
+    "Le palmarès de la table",
+    "Qui est le plus… ?"
+  ],
+  "share_caption": "Le classement de notre réveillon selon Votomaton 🎄 100 % parodique",
+  "rule": "Le classement et le 'gâcheur' sont tirés par le PRNG (empreinte de la photo de groupe + liste des surnoms). Aucun classement ne doit être présenté comme un fait sur une personne."
+}

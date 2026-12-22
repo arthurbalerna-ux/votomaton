@@ -1,0 +1,210 @@
+[
+  {
+    "input": {
+      "reroll": 0,
+      "photoHash": "fabcd0fabcd0fabcd0fabcd0fabcd0fabcd0fabcd0fabcd0fabcd0fabcd0fabc",
+      "answers": [
+        {
+          "questionId": "q_croissant",
+          "choiceId": "a"
+        }
+      ]
+    },
+    "output": {
+      "version": 1,
+      "lines": [
+        {
+          "candidateId": "asselineau",
+          "percent": 68
+        },
+        {
+          "candidateId": "lalanne",
+          "percent": 12
+        },
+        {
+          "candidateId": "zemmour",
+          "percent": 10
+        },
+        {
+          "candidateId": "glucksmann",
+          "percent": 10
+        }
+      ],
+      "tribeId": "upr",
+      "family": "ovni",
+      "meters": {
+        "mauvaiseFoi": 20,
+        "talentPourLaDispute": 42,
+        "enviePourLeFromage": 32
+      }
+    }
+  },
+  {
+    "input": {
+      "reroll": 1,
+      "photoHash": "fabcd1fabcd1fabcd1fabcd1fabcd1fabcd1fabcd1fabcd1fabcd1fabcd1fabc",
+      "answers": [
+        {
+          "questionId": "q_croissant",
+          "choiceId": "a"
+        }
+      ]
+    },
+    "output": {
+      "version": 1,
+      "lines": [
+        {
+          "candidateId": "durif",
+          "percent": 63
+        },
+        {
+          "candidateId": "villepin",
+          "percent": 20
+        },
+        {
+          "candidateId": "kazib",
+          "percent": 17
+        }
+      ],
+      "tribeId": "sd",
+      "family": "ovni",
+      "meters": {
+        "mauvaiseFoi": 5,
+        "talentPourLaDispute": 22,
+        "enviePourLeFromage": 23
+      }
+    }
+  },
+  {
+    "input": {
+      "reroll": 2,
+      "photoHash": "fabcd2fabcd2fabcd2fabcd2fabcd2fabcd2fabcd2fabcd2fabcd2fabcd2fabc",
+      "answers": [
+        {
+          "questionId": "q_croissant",
+          "choiceId": "a"
+        }
+      ]
+    },
+    "output": {
+      "version": 1,
+      "lines": [
+        {
+          "candidateId": "zemmour",
+          "percent": 72
+        },
+        {
+          "candidateId": "branco",
+          "percent": 10
+        },
+        {
+          "candidateId": "asselineau",
+          "percent": 7
+        },
+        {
+          "candidateId": "kazib",
+          "percent": 7
+        },
+        {
+          "candidateId": "philippe",
+          "percent": 4
+        }
+      ],
+      "tribeId": "rq",
+      "family": "extreme_droite",
+      "meters": {
+        "mauvaiseFoi": 80,
+        "talentPourLaDispute": 14,
+        "enviePourLeFromage": 83
+      }
+    }
+  },
+  {
+    "input": {
+      "reroll": 3,
+      "photoHash": "fabcd3fabcd3fabcd3fabcd3fabcd3fabcd3fabcd3fabcd3fabcd3fabcd3fabc",
+      "answers": [
+        {
+          "questionId": "q_croissant",
+          "choiceId": "a"
+        }
+      ]
+    },
+    "output": {
+      "version": 1,
+      "lines": [
+        {
+          "candidateId": "attal",
+          "percent": 52
+        },
+        {
+          "candidateId": "arthaud",
+          "percent": 23
+        },
+        {
+          "candidateId": "becht",
+          "percent": 12
+        },
+        {
+          "candidateId": "riner",
+          "percent": 8
+        },
+        {
+          "candidateId": "lepen",
+          "percent": 5
+        }
+      ],
+      "tribeId": "re",
+      "family": "centre",
+      "meters": {
+        "mauvaiseFoi": 97,
+        "talentPourLaDispute": 32,
+        "enviePourLeFromage": 91
+      }
+    }
+  },
+  {
+    "input": {
+      "reroll": 4,
+      "photoHash": "fabcd4fabcd4fabcd4fabcd4fabcd4fabcd4fabcd4fabcd4fabcd4fabcd4fabc",
+      "answers": [
+        {
+          "questionId": "q_croissant",
+          "choiceId": "a"
+        }
+      ]
+    },
+    "output": {
+      "version": 1,
+      "lines": [
+        {
+          "candidateId": "batho",
+          "percent": 65
+        },
+        {
+          "candidateId": "lepen",
+          "percent": 13
+        },
+        {
+          "candidateId": "becht",
+          "percent": 12
+        },
+        {
+          "candidateId": "dupontaignan",
+          "percent": 6
+        },
+        {
+          "candidateId": "lisnard",
+          "percent": 4
+        }
+      ],
+      "tribeId": "ge",
+      "family": "gauche",
+      "meters": {
+        "mauvaiseFoi": 70,
+        "talentPourLaDispute": 4,
+        "enviePourLeFromage": 48
+      }
+    }
+  }
+]

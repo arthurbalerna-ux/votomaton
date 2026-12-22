@@ -1,0 +1,705 @@
+{
+  "note": "Personnages FICTIFS. Illustrations cartoon générées par IA, légende obligatoire 'Personnage fictif, généré par IA'. 3 cartes par famille (15 au total) : Codex doit en produire 50 au total (10 par famille), même ton, relecture humaine. Aucun nom ou slogan réel. Caricature de POSTURES, jamais de groupes ou de personnes.",
+  "cards": [
+    {
+      "id": "qc_eg_1",
+      "firstName": "Odette",
+      "age": 52,
+      "job": "Contrôleuse de tickets de pétanque",
+      "clues": [
+        "Apporte son propre mégaphone au dîner.",
+        "A déjà rédigé le règlement de la salade de fruits.",
+        "Dit « camarade » à son facteur."
+      ],
+      "proposal": "Partageons les parts de galette à la minute près.",
+      "family": "extreme_gauche",
+      "review": "ok"
+    },
+    {
+      "id": "qc_eg_2",
+      "firstName": "Brahim",
+      "age": 29,
+      "job": "Livreur de pizzas et de tracts",
+      "clues": [
+        "Fait des assemblées générales pour choisir la playlist.",
+        "Porte toujours un badge de plus que nécessaire.",
+        "Appelle son chat « le Prolétaire »."
+      ],
+      "proposal": "La dernière part de pizza appartient à tout le monde, donc à moi.",
+      "family": "extreme_gauche",
+      "review": "ok"
+    },
+    {
+      "id": "qc_eg_3",
+      "firstName": "Lucie",
+      "age": 34,
+      "job": "Dessinatrice d'affiches de manif",
+      "clues": [
+        "Rédige un manifeste pour demander le sel.",
+        "A trois pétitions dans son sac.",
+        "Parle fort pour que le voisin entende."
+      ],
+      "proposal": "Un piquet de grève pour le micro-ondes.",
+      "family": "extreme_gauche",
+      "review": "ok"
+    },
+    {
+      "id": "qc_g_1",
+      "firstName": "Matéo",
+      "age": 34,
+      "job": "Coach en méditation de quartier",
+      "clues": [
+        "A un tote bag pour chaque cause.",
+        "Dit « il faut qu'on en parle » avant de manger.",
+        "Trie même ses chaussettes."
+      ],
+      "proposal": "Un référendum pour chaque dessert.",
+      "family": "gauche",
+      "review": "ok"
+    },
+    {
+      "id": "qc_g_2",
+      "firstName": "Nadia",
+      "age": 45,
+      "job": "Bibliothécaire militante du compost",
+      "clues": [
+        "Cite un essai par repas.",
+        "Parle de « transition » pour dire qu'elle déménage.",
+        "A une carte de dix associations."
+      ],
+      "proposal": "Une taxe sur les chips en sachet plastique.",
+      "family": "gauche",
+      "review": "ok"
+    },
+    {
+      "id": "qc_g_3",
+      "firstName": "Hervé",
+      "age": 57,
+      "job": "Prof de lettres et poète du dimanche",
+      "clues": [
+        "Se met à lire un poème au moment du fromage.",
+        "A un avis sur l'avenir de la planète et celui de la cantine.",
+        "Porte une écharpe même au salon."
+      ],
+      "proposal": "Plus de livres dans le sapin.",
+      "family": "gauche",
+      "review": "ok"
+    },
+    {
+      "id": "qc_c_1",
+      "firstName": "Claire",
+      "age": 41,
+      "job": "Médiatrice de belote",
+      "clues": [
+        "Répond « en même temps » à tout.",
+        "Prend la bûche ET la galette.",
+        "Cherche le compromis, même sur la couleur du sapin."
+      ],
+      "proposal": "Un comité d'experts pour choisir la musique.",
+      "family": "centre",
+      "review": "ok"
+    },
+    {
+      "id": "qc_c_2",
+      "firstName": "Antoine",
+      "age": 38,
+      "job": "Consultant en optimisation de repas",
+      "clues": [
+        "Parle de « trajectoire » pour son arrivée.",
+        "A fait un tableau Excel des plats.",
+        "Dit « pragmatique » dix fois par heure."
+      ],
+      "proposal": "Un plan d'action de 5 points pour le plan de table.",
+      "family": "centre",
+      "review": "ok"
+    },
+    {
+      "id": "qc_c_3",
+      "firstName": "Yasmine",
+      "age": 30,
+      "job": "Cheffe de projet du réveillon",
+      "clues": [
+        "Écrit « point d'étape » dans le groupe famille.",
+        "Ne dit jamais « oui » ni « non ».",
+        "Applique la méthode des petits pas à la vaisselle."
+      ],
+      "proposal": "Une concertation de 15 minutes avant de découper la dinde.",
+      "family": "centre",
+      "review": "ok"
+    },
+    {
+      "id": "qc_d_1",
+      "firstName": "Gérard",
+      "age": 58,
+      "job": "Grand maître du barbecue",
+      "clues": [
+        "Dit « de mon temps » avant de resservir.",
+        "Connaît par cœur la bonne température du rosé.",
+        "Range le lave-vaisselle à sa manière, qui est la seule."
+      ],
+      "proposal": "Remettons de l'ordre dans le lave-vaisselle.",
+      "family": "droite",
+      "review": "ok"
+    },
+    {
+      "id": "qc_d_2",
+      "firstName": "Béatrice",
+      "age": 63,
+      "job": "Présidente du comité des fêtes",
+      "clues": [
+        "Veut que chacun ait sa place à table, avec son étiquette.",
+        "Respecte les horaires de l'apéro.",
+        "A un classeur avec les recettes de famille."
+      ],
+      "proposal": "Un budget équilibré pour la bûche.",
+      "family": "droite",
+      "review": "ok"
+    },
+    {
+      "id": "qc_d_3",
+      "firstName": "Xavier",
+      "age": 44,
+      "job": "Chef d'entreprise de la raclette",
+      "clues": [
+        "Dit « responsabilité » en tendant l'assiette.",
+        "A déjà fait un business plan pour l'apéro.",
+        "Aime que « chacun se débrouille » pour le café."
+      ],
+      "proposal": "Des chips au mérite.",
+      "family": "droite",
+      "review": "ok"
+    },
+    {
+      "id": "qc_ed_1",
+      "firstName": "Josiane",
+      "age": 61,
+      "job": "Gardienne du fromage",
+      "clues": [
+        "Surveille chaque assiette comme une frontière.",
+        "Dit « chez nous » à tout propos.",
+        "A son avis sur l'ordre dans lequel on mange."
+      ],
+      "proposal": "Un fromage d'ici avant le fromage d'ailleurs.",
+      "family": "extreme_droite",
+      "review": "ok"
+    },
+    {
+      "id": "qc_ed_2",
+      "firstName": "Dimitri",
+      "age": 49,
+      "job": "Historien amateur de la dinde",
+      "clues": [
+        "Raconte comment on mangeait « avant ».",
+        "Corrige l'orthographe du menu au stylo.",
+        "Veut des tickets pour entrer dans la cuisine."
+      ],
+      "proposal": "Un contrôle des plats à l'entrée de la salle à manger.",
+      "family": "extreme_droite",
+      "review": "ok"
+    },
+    {
+      "id": "qc_ed_3",
+      "firstName": "Maryse",
+      "age": 55,
+      "job": "Cheffe de la sécurité du buffet",
+      "clues": [
+        "Refuse qu'on touche à son gratin sans autorisation.",
+        "Compte les convives deux fois.",
+        "Dit « il faut fermer le portail » même sans portail."
+      ],
+      "proposal": "Une muraille de fromage autour du salon.",
+      "family": "extreme_droite",
+      "review": "ok"
+    },
+    {
+      "id": "new_0",
+      "firstName": "Lou",
+      "age": 20,
+      "job": "Déléguée des vestiaires",
+      "clues": [
+        "Compte les casiers vides",
+        "Convoque une assemblée à la piscine",
+        "Refuse la ligne VIP"
+      ],
+      "proposal": "Les plongeoirs appartiennent à ceux qui nagent !",
+      "family": "extreme_gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_1",
+      "firstName": "Nino",
+      "age": 33,
+      "job": "Livreur de confettis",
+      "clues": [
+        "Organise un piquet devant la fête",
+        "Mutualise les cotillons",
+        "Pointe les heures de danse"
+      ],
+      "proposal": "La piste aux danseurs, le gâteau aux livreurs !",
+      "family": "extreme_gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_2",
+      "firstName": "Suzie",
+      "age": 46,
+      "job": "Souffleuse de bougies",
+      "clues": [
+        "A syndiqué les briquets",
+        "Défile autour du gâteau",
+        "Réclame une pause à chaque vœu"
+      ],
+      "proposal": "Nationalisons les anniversaires !",
+      "family": "extreme_gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_3",
+      "firstName": "Tom",
+      "age": 59,
+      "job": "Veilleur de camping",
+      "clues": [
+        "Occupe le bungalow témoin",
+        "Élit les responsables de tente",
+        "Partage les sardines"
+      ],
+      "proposal": "Aucun matelas gonflable en Bourse !",
+      "family": "extreme_gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_4",
+      "firstName": "Aya",
+      "age": 25,
+      "job": "Réparatrice de réveils",
+      "clues": [
+        "Réunit le comité des dormeurs",
+        "Abolit les grades au lit",
+        "Bloque le lundi"
+      ],
+      "proposal": "La grève générale commence après la sieste !",
+      "family": "extreme_gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_5",
+      "firstName": "Lino",
+      "age": 38,
+      "job": "Accordeur de cloches",
+      "clues": [
+        "Distribue des tracts au clocher",
+        "Prône la cloche collective",
+        "Refuse les heures sup"
+      ],
+      "proposal": "Le temps de travail sonnera deux fois moins !",
+      "family": "extreme_gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_6",
+      "firstName": "Lola",
+      "age": 51,
+      "job": "Dresseuse de caddies",
+      "clues": [
+        "Fonde une coopérative de roues",
+        "Manifeste en caisse",
+        "Boycotte le rayon luxe"
+      ],
+      "proposal": "Exproprions les jetons !",
+      "family": "extreme_gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_7",
+      "firstName": "Jo",
+      "age": 64,
+      "job": "Bibliothécaire de plage",
+      "clues": [
+        "Prête des parasols",
+        "Budget participatif au goûter",
+        "Installe un bac à compost"
+      ],
+      "proposal": "Une crème solaire publique pour chaque serviette !",
+      "family": "gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_8",
+      "firstName": "Mia",
+      "age": 30,
+      "job": "Couturière de nuages",
+      "clues": [
+        "Répare au lieu de jeter",
+        "Tarif solidaire",
+        "Prend le vélo sous la pluie"
+      ],
+      "proposal": "Subventionnons les parapluies partagés !",
+      "family": "gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_9",
+      "firstName": "Ali",
+      "age": 43,
+      "job": "Conducteur de pédalo",
+      "clues": [
+        "Veut une ligne municipale",
+        "Organise une consultation sur le lac",
+        "Distribue des gilets gratuits"
+      ],
+      "proposal": "Gratuité des transports même à pédales !",
+      "family": "gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_10",
+      "firstName": "Eva",
+      "age": 56,
+      "job": "Arbitre de marelle",
+      "clues": [
+        "Dessine des cases accessibles",
+        "Vote les règles en conseil",
+        "Recycle la craie"
+      ],
+      "proposal": "Une cour de récré par quartier !",
+      "family": "gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_11",
+      "firstName": "Paco",
+      "age": 22,
+      "job": "Jardinier de balcon",
+      "clues": [
+        "Plante en commun",
+        "Milite pour les pistes cyclables",
+        "Partage les récoltes"
+      ],
+      "proposal": "Un potager social dans chaque ascenseur !",
+      "family": "gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_12",
+      "firstName": "Emma",
+      "age": 35,
+      "job": "Prof de karaoké",
+      "clues": [
+        "Ouvre une chorale associative",
+        "Défend les petits budgets",
+        "Fait tourner le micro"
+      ],
+      "proposal": "Un service public de la fausse note !",
+      "family": "gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_13",
+      "firstName": "Sam",
+      "age": 48,
+      "job": "Maître des soupes",
+      "clues": [
+        "Achète en circuit court",
+        "Cuisine à prix libre",
+        "Siège au conseil de quartier"
+      ],
+      "proposal": "Une louche progressive selon les revenus !",
+      "family": "gauche",
+      "review": "todo"
+    },
+    {
+      "id": "new_14",
+      "firstName": "Rose",
+      "age": 61,
+      "job": "Experte en coussins",
+      "clues": [
+        "Arbitre le canapé",
+        "Propose un test de six mois",
+        "Mesure le confort en graphiques"
+      ],
+      "proposal": "Moitié mousse, moitié plume, bilan en juin.",
+      "family": "centre",
+      "review": "todo"
+    },
+    {
+      "id": "new_15",
+      "firstName": "Milo",
+      "age": 27,
+      "job": "Médiateur de files",
+      "clues": [
+        "Adore les compromis",
+        "Crée un comité pilote",
+        "Consulte les deux queues"
+      ],
+      "proposal": "Fusionnons les files un jour sur deux.",
+      "family": "centre",
+      "review": "todo"
+    },
+    {
+      "id": "new_16",
+      "firstName": "Lisa",
+      "age": 40,
+      "job": "Coach en réunions",
+      "clues": [
+        "Monte une start-up de consensus",
+        "Invite tous les voisins",
+        "Veut simplifier les débats"
+      ],
+      "proposal": "Un guichet unique pour choisir le dessert.",
+      "family": "centre",
+      "review": "todo"
+    },
+    {
+      "id": "new_17",
+      "firstName": "Tao",
+      "age": 53,
+      "job": "Analyste de pizza",
+      "clues": [
+        "Réunit les indécis",
+        "Fait un tableau comparatif",
+        "Vote pour deux moitiés"
+      ],
+      "proposal": "L’ananas en option régionale expérimentale.",
+      "family": "centre",
+      "review": "todo"
+    },
+    {
+      "id": "new_18",
+      "firstName": "Inès",
+      "age": 66,
+      "job": "Designer de bancs",
+      "clues": [
+        "Trouve deux usages à tout",
+        "Teste avant de décider",
+        "Négocie avec les pigeons"
+      ],
+      "proposal": "Un banc public financé à moitié par les miettes.",
+      "family": "centre",
+      "review": "todo"
+    },
+    {
+      "id": "new_19",
+      "firstName": "Marc",
+      "age": 32,
+      "job": "Facilitateur de pause",
+      "clues": [
+        "Évalue le café",
+        "Anime un atelier transversal",
+        "Refuse de trancher"
+      ],
+      "proposal": "Un thé au café pour rapprocher les équipes.",
+      "family": "centre",
+      "review": "todo"
+    },
+    {
+      "id": "new_20",
+      "firstName": "Lucie",
+      "age": 45,
+      "job": "Gérante de giratoire",
+      "clues": [
+        "Prend toutes les sorties",
+        "Prône la concertation",
+        "Chiffre les détours"
+      ],
+      "proposal": "Un rond-point de dialogue par intersection.",
+      "family": "centre",
+      "review": "todo"
+    },
+    {
+      "id": "new_21",
+      "firstName": "Anouk",
+      "age": 58,
+      "job": "Cheffe de rang",
+      "clues": [
+        "Règle les places au millimètre",
+        "Veut moins de formulaires",
+        "Prime le mérite"
+      ],
+      "proposal": "Une réduction fiscale pour les tables impeccables.",
+      "family": "droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_22",
+      "firstName": "Max",
+      "age": 24,
+      "job": "Loueur de luges",
+      "clues": [
+        "Défend les entrepreneurs",
+        "Chronomètre les descentes",
+        "Respecte le règlement"
+      ],
+      "proposal": "Privatisons la remontée du jardin !",
+      "family": "droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_23",
+      "firstName": "Sacha",
+      "age": 37,
+      "job": "Comptable de biscuits",
+      "clues": [
+        "Équilibre le goûter",
+        "Déteste le gaspillage",
+        "Récompense l’effort"
+      ],
+      "proposal": "Pas de deuxième biscuit sans budget voté.",
+      "family": "droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_24",
+      "firstName": "Éloi",
+      "age": 50,
+      "job": "Chef de fanfare",
+      "clues": [
+        "Exige la ponctualité",
+        "Respecte la hiérarchie",
+        "Gère son école privée"
+      ],
+      "proposal": "Une médaille pour le premier arrivé en répétition.",
+      "family": "droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_25",
+      "firstName": "Sara",
+      "age": 63,
+      "job": "Fondatrice de laverie",
+      "clues": [
+        "Défend la concurrence",
+        "Supprime trois taxes",
+        "Plie au carré"
+      ],
+      "proposal": "Libérez le marché de la chaussette !",
+      "family": "droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_26",
+      "firstName": "Noam",
+      "age": 29,
+      "job": "Gardien de bowling",
+      "clues": [
+        "Sanctionne les fautes",
+        "Veut de l’ordre",
+        "Valorise la propriété"
+      ],
+      "proposal": "Un casier par joueur, un cadenas par casier.",
+      "family": "droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_27",
+      "firstName": "Léa",
+      "age": 42,
+      "job": "Marchande de minutes",
+      "clues": [
+        "Prône les heures supplémentaires",
+        "Investit tôt",
+        "Surveille les dépenses"
+      ],
+      "proposal": "Défiscalisons les réveils avant six heures.",
+      "family": "droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_28",
+      "firstName": "Paul",
+      "age": 55,
+      "job": "Conservateur de fanions",
+      "clues": [
+        "Hisse un drapeau au petit déjeuner",
+        "Exige le retour des anciennes règles",
+        "Contrôle la frontière du jardin"
+      ],
+      "proposal": "Un hymne avant chaque barbecue !",
+      "family": "extreme_droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_29",
+      "firstName": "Elsa",
+      "age": 21,
+      "job": "Gardienne du buffet",
+      "clues": [
+        "Trace une limite autour du pâté",
+        "Brandit son blason",
+        "Prône la priorité nationale"
+      ],
+      "proposal": "Un passeport pour chaque cornichon !",
+      "family": "extreme_droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_30",
+      "firstName": "Rémi",
+      "age": 34,
+      "job": "Historien des ronds de serviette",
+      "clues": [
+        "Regrette le siècle dernier",
+        "Rétablit les anciens symboles",
+        "Parle de souveraineté à table"
+      ],
+      "proposal": "Retrouvons nos frontières en tissu brodé !",
+      "family": "extreme_droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_31",
+      "firstName": "Jade",
+      "age": 47,
+      "job": "Douanière de placard",
+      "clues": [
+        "Contrôle les étiquettes",
+        "Collectionne les cocardes",
+        "Refuse les traités du frigo"
+      ],
+      "proposal": "Une douane à chaque étage du garde-manger !",
+      "family": "extreme_droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_32",
+      "firstName": "Gus",
+      "age": 60,
+      "job": "Sonneur de trompette",
+      "clues": [
+        "Défile au lever du soleil",
+        "Ressort les vieux uniformes",
+        "Veut un chef unique"
+      ],
+      "proposal": "Un salut au drapeau avant la sonnerie du réveil.",
+      "family": "extreme_droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_33",
+      "firstName": "Lise",
+      "age": 26,
+      "job": "Restauratrice de remparts",
+      "clues": [
+        "Ferme les portes à vingt heures",
+        "Décore de fanions",
+        "Rêve de grandeur passée"
+      ],
+      "proposal": "Des douves souveraines autour de chaque lotissement !",
+      "family": "extreme_droite",
+      "review": "todo"
+    },
+    {
+      "id": "new_34",
+      "firstName": "Hugo",
+      "age": 39,
+      "job": "Chroniqueur de village",
+      "clues": [
+        "Jure par les archives",
+        "Réclame un contrôle aux entrées",
+        "Veut restaurer le prestige national"
+      ],
+      "proposal": "Le Monopoly retrouvera ses frontières historiques !",
+      "family": "extreme_droite",
+      "review": "todo"
+    }
+  ]
+}

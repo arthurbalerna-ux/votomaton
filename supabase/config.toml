@@ -1,0 +1,3 @@
+project_id = "votomaton"
+[functions.votomaton-api]
+verify_jwt = true

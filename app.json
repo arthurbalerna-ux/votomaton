@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Votomaton",
+    "slug": "votomaton",
+    "scheme": "votomaton",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.nga.votomaton",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Prends un selfie pour illustrer ton résultat ou une photo avec l’accord de ton ami pour un jeu.",
+        "NSPhotoLibraryAddUsageDescription": "Enregistre tes cartes Votomaton dans Photos pour les partager.",
+        "NSPhotoLibraryUsageDescription": "Choisis une image pour personnaliser ta carte de jeu.",
+        "CFBundleDevelopmentRegion": "fr",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "appleTeamId": "NGAU42SNSX"
+    },
+    "android": {
+      "package": "com.nga.votomaton",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "recordAudioAndroid": false,
+          "microphonePermission": false,
+          "cameraPermission": "Prends un selfie pour illustrer ton résultat ou une photo avec l’accord de ton ami pour un jeu."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "microphonePermission": false,
+          "cameraPermission": "Prends un selfie pour illustrer ton résultat ou une photo avec l’accord de ton ami pour un jeu.",
+          "photosPermission": "Choisis une image pour personnaliser ta carte de jeu."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFD60A",
+          "image": "./assets/launch.png",
+          "imageWidth": 225
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png",
+    "owner": "arthurbalernas-team",
+    "extra": {
+      "eas": {
+        "projectId": "38a8163b-c8c8-4acf-83a9-e949cd62fd6f"
+      }
+    }
+  }
+}

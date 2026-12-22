@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+.env*
+.git/
+.DS_Store
+publication/
+web/
+marketing/
+reference/
+docs/
+supabase/
+tests/

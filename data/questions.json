@@ -1,0 +1,149 @@
+{
+  "note": "Réponses = 'bruit' pour la graine + une ligne d'humour de convive. AUCUN lien sémantique avec une famille politique (ne jamais en ajouter).",
+  "questions": [
+    {
+      "id": "q_croissant",
+      "text": "Croissant ou pain au chocolat ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Croissant 🥐",
+          "tag": "croissant",
+          "roast": "Tu défends le croissant comme si on t'avait attaqué en personne."
+        },
+        {
+          "id": "b",
+          "label": "Pain au chocolat 🍫",
+          "tag": "painchoc",
+          "roast": "Tu dis « chocolatine » pour provoquer. Tu sais très bien ce que tu fais."
+        }
+      ]
+    },
+    {
+      "id": "q_retard",
+      "text": "Tu arrives en avance ou tu « arrives dans 10 minutes » ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "En avance",
+          "tag": "avance",
+          "roast": "Tu arrives en avance et tu gênes l'hôte qui est encore en peignoir."
+        },
+        {
+          "id": "b",
+          "label": "Dans 10 minutes (une heure)",
+          "tag": "retard",
+          "roast": "Tu es le seul à arriver au dessert en disant « j'ai failli rater l'apéro »."
+        }
+      ]
+    },
+    {
+      "id": "q_pull",
+      "text": "Pull de Noël moche : fierté ou crime ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Fierté ✨",
+          "tag": "pullfier",
+          "roast": "Ton pull de Noël clignote. Tu en es très heureux. L'ampoule, moins."
+        },
+        {
+          "id": "b",
+          "label": "Crime ⚖️",
+          "tag": "pullcrime",
+          "roast": "Tu trouves les pulls de Noël ridicules. Tu en as un caché dans le tiroir."
+        }
+      ]
+    },
+    {
+      "id": "q_spoil",
+      "text": "Tu spoilles les cadeaux ou tu patientes ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Je spoile",
+          "tag": "spoil",
+          "roast": "Tu as secoué ton paquet trois fois. Tu connais déjà le contenu."
+        },
+        {
+          "id": "b",
+          "label": "Je patiente",
+          "tag": "patient",
+          "roast": "Tu attends minuit pour ouvrir, et tu le dis à tout le monde, comme une médaille."
+        }
+      ]
+    },
+    {
+      "id": "q_raclette",
+      "text": "Raclette ou fondue ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Raclette 🧀",
+          "tag": "raclette",
+          "roast": "Tu comptes les tranches de fromage dans l'assiette des autres. Pour la science."
+        },
+        {
+          "id": "b",
+          "label": "Fondue 🫕",
+          "tag": "fondue",
+          "roast": "Si ton pain tombe dans la fondue, tu appelles ça « une négociation ». Il y a un gage."
+        }
+      ]
+    },
+    {
+      "id": "q_dessert",
+      "text": "Tu parles politique au dessert : jamais ou toujours ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Jamais",
+          "tag": "jamaispol",
+          "roast": "Tu changes de sujet dès que quelqu'un dit « alors, 2027… ». Mais tu écoutes."
+        },
+        {
+          "id": "b",
+          "label": "Toujours",
+          "tag": "toujourspol",
+          "roast": "Tu ouvres le débat avec « moi, je ne fais pas de politique, mais… ». Ça dure deux heures."
+        }
+      ]
+    },
+    {
+      "id": "q_nuit",
+      "text": "Story à 3 h du matin ou dodo à 22 h ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Story à 3 h",
+          "tag": "nuit",
+          "roast": "Tu postes encore à 3 h du matin. Ta tante te like à 3 h 01."
+        },
+        {
+          "id": "b",
+          "label": "Dodo à 22 h",
+          "tag": "dodo",
+          "roast": "Tu dis « je ferme les yeux deux minutes » à 21 h 30. À 21 h 31, tu ronfles."
+        }
+      ]
+    },
+    {
+      "id": "q_dinde",
+      "text": "Dinde ou bûche ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Dinde 🦃",
+          "tag": "dinde",
+          "roast": "Tu regardes la dinde en te demandant qui va la découper. Tu es déjà prêt à te taire."
+        },
+        {
+          "id": "b",
+          "label": "Bûche 🎂",
+          "tag": "buche",
+          "roast": "Tu sautes direct à la bûche. Personne ne te l'a interdit, mais tout le monde l'a vu."
+        }
+      ]
+    }
+  ]
+}

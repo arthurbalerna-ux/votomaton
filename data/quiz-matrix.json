@@ -1,0 +1,5317 @@
+{
+ "meta": {
+  "version": "v3",
+  "generated": "2026-12-14",
+  "scale": "scores 0-3 par option; 3 = la position du candidat; calcul = max(0, 3 - 1.2 x |option - stance|)",
+  "stance": "position du candidat sur l'axe de la question (0 = 1re option, 3 = 4e option, décimales = entre deux)",
+  "source_principale": "PresiTracker 2027 (presitracker2027.fr), pages candidats consultées le 14/12/2026; programmes officiels cités dans chaque cellule",
+  "editorial_notice": "La conversion mesure -> position sur l'axe est une interprétation éditoriale. confidence=low => à relire avant publication (needs_verification).",
+  "min_documented_to_rank": 5,
+  "rank_tiers": {
+   "classified": "≥5 positions documentées (sur 10)",
+   "joker": "<5 : jamais classé, apparaît seulement comme candidat surprise parodique"
+  }
+ },
+ "candidates": {
+  "melenchon": {
+   "name": "Jean-Luc Mélenchon",
+   "party": "La France insoumise (avec Les Écologistes)",
+   "documented_count": 10,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Indexation des salaires sur l'inflation et conférence sur les salaires",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Augmenter les salaires et réduire les inégalités salariales dans l’entreprise (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      },
+      {
+       "title": "SMIC porté à 1 700 € nets",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Abrogation de la réforme de 2023 comme première étape vers la retraite à 60 ans",
+       "kind": "Programme",
+       "date": "27 août 2026",
+       "doc": "Dette, retraites, fiscalité… que retenir du premier débat des candidats à l’élection présidentielle ? · Public Sénat, 27 août 2026 · presse"
+      },
+      {
+       "title": "Retraite à 60 ans après 40 années de cotisation",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Réduire le temps de travail et faire naître une société du temps choisi (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 0.3,
+     "scores": [
+      2.64,
+      2.16,
+      0.96,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Carte de séjour de dix ans comme titre de référence",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Pour une politique migratoire humaniste et réaliste (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      },
+      {
+       "title": "Régularisation des parents d'enfants scolarisés et des étudiants",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Pour une politique migratoire humaniste et réaliste (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Plan d'urgence pour l'éolien en mer et les énergies marines",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Être à la hauteur de la responsabilité maritime française (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      },
+      {
+       "title": "Pôle public de l'énergie : renationalisation d'EDF et d'Engie",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Organiser le 100 % d’énergies renouvelables en 2050 et la rénovation énergétique (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Abandon des projets d'EPR",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Organiser le 100 % d’énergies renouvelables en 2050 et la rénovation énergétique (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      },
+      {
+       "title": "Sortie du nucléaire",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Organiser le 100 % d’énergies renouvelables en 2050 et la rénovation énergétique (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "« Désobéissance » aux règles européennes jugées incompatibles avec le programme",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Désobéir à chaque fois que c’est nécessaire pour mettre en œuvre notre programme (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      },
+      {
+       "title": "Renégociation concertée des traités européens soumise à référendum (« plan A »)",
+       "kind": "Programme",
+       "date": "28 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Chapitre 17 : Europe (page archivée) · La France insoumise (melenchon2027.fr), 28 janv. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Abrogation de la loi de 2017 sur l'usage des armes en cas de refus d'obtempérer",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Refonder une police républicaine (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      },
+      {
+       "title": "Autorité indépendante à la place de l'IGPN et de l'IGGN",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Refonder une police républicaine (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Hausse des droits de succession sur les plus hauts patrimoines",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Faire la révolution fiscale (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      },
+      {
+       "title": "Héritage maximal de 12 M€",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Faire la révolution fiscale (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Plus de 100 Md€ de recettes nouvelles en 2027 prélevées sur les plus riches",
+       "kind": "Programme",
+       "date": "14 oct. 2026",
+       "doc": "Comment nous allons remettre de l'ordre dans les comptes publics · La France insoumise (melenchon2027.fr), 14 oct. 2026 · programme"
+      },
+      {
+       "title": "25 Md€ consacrés à la réduction de la dette dans le contre-budget",
+       "kind": "Déclaration",
+       "date": "15 oct. 2026",
+       "doc": "Tirer les comptes publics de l'ornière libérale · Blog de Jean-Luc Mélenchon, 15 oct. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Liste des biens communs fixée par référendum",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Collectiviser les biens communs fondamentaux (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      },
+      {
+       "title": "Référendum obligatoire pour toute révision constitutionnelle ou nouveau traité européen",
+       "kind": "Programme",
+       "date": "22 janv. 2026",
+       "doc": "L'Avenir en commun, édition 2025 – Une République permettant l’intervention populaire (page archivée) · La France insoumise (melenchon2027.fr), 22 janv. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/melenchon"
+    }
+   ]
+  },
+  "arthaud": {
+   "name": "Nathalie Arthaud",
+   "party": "Lutte ouvrière",
+   "documented_count": 6,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Indexation des salaires sur l'inflation",
+       "kind": "Déclaration",
+       "date": "12 oct. 2026",
+       "doc": "Le 17 octobre et après, montrons que l'esprit de révolte n'a pas d'âge ! · Lutte ouvrière, 12 oct. 2026 · officiel"
+      },
+      {
+       "title": "SMIC porté à 2 200 € nets",
+       "kind": "Déclaration",
+       "date": "26 sept. 2026",
+       "doc": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud · Lutte ouvrière, 26 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/arthaud"
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Régularisation de tous les sans-papiers",
+       "kind": "Déclaration",
+       "date": "14 mars 2026",
+       "doc": "Slogans Lutte ouvrière — Manifestation Marche des Solidarités du 14 mars 2026 · Lutte ouvrière, 14 mars 2026 · officiel"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/arthaud"
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 0.8,
+     "scores": [
+      2.04,
+      2.76,
+      1.56,
+      0.36
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Rejet du souverainisme",
+       "kind": "Déclaration",
+       "date": "26 sept. 2026",
+       "doc": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud · Lutte ouvrière, 26 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/arthaud"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Dénonciation du racisme dans la police",
+       "kind": "Déclaration",
+       "date": "26 sept. 2026",
+       "doc": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud · Lutte ouvrière, 26 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/arthaud"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Réquisition des profits des secteurs pétrolier et de l'armement",
+       "kind": "Déclaration",
+       "date": "26 sept. 2026",
+       "doc": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud · Lutte ouvrière, 26 sept. 2026 · discours"
+      },
+      {
+       "title": "Levée du secret commercial",
+       "kind": "Déclaration",
+       "date": "26 sept. 2026",
+       "doc": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud · Lutte ouvrière, 26 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/arthaud"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Services publics financés par les profits réquisitionnés",
+       "kind": "Déclaration",
+       "date": "26 sept. 2026",
+       "doc": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud · Lutte ouvrière, 26 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/arthaud"
+    },
+    {
+     "q": 10,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    }
+   ]
+  },
+  "kazib": {
+   "name": "Anasse Kazib",
+   "party": "Révolution permanente",
+   "documented_count": 7,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Hausse de 500 € de tous les salaires",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Programme d'Anasse Kazib (2027 en élaboration) · Site de campagne d'Anasse Kazib · programme"
+      },
+      {
+       "title": "Indexation des salaires sur l'inflation",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/kazib"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Retraite à 55 ans pour les métiers pénibles",
+       "kind": null,
+       "date": null,
+       "doc": null
+      },
+      {
+       "title": "Retraite à 60 ans sans condition d'annuités",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/kazib"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Régularisation de tous les sans-papiers",
+       "kind": null,
+       "date": null,
+       "doc": null
+      },
+      {
+       "title": "Liberté de circulation et d'installation",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Programme d'Anasse Kazib (2027 en élaboration) · Site de campagne d'Anasse Kazib · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/kazib"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 0.2,
+     "scores": [
+      2.76,
+      2.04,
+      0.84,
+      0
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Expropriation du secteur de l'énergie sous contrôle des travailleurs",
+       "kind": null,
+       "date": null,
+       "doc": null
+      },
+      {
+       "title": "Expropriation du secteur des transports sous contrôle des travailleurs",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Programme d'Anasse Kazib (2027 en élaboration) · Site de campagne d'Anasse Kazib · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/kazib"
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Dissolution des corps spéciaux de police",
+       "kind": null,
+       "date": null,
+       "doc": null
+      },
+      {
+       "title": "Abrogation des lois sécuritaires, à commencer par la loi de 2004",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/kazib"
+    },
+    {
+     "q": 8,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Investissements massifs dans les services publics",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/kazib"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Fin de la Ve République et de la présidence de la République",
+       "kind": null,
+       "date": null,
+       "doc": null
+      },
+      {
+       "title": "Suppression du Conseil constitutionnel",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/kazib"
+    }
+   ]
+  },
+  "labib": {
+   "name": "Selma Labib",
+   "party": "NPA-Révolutionnaires",
+   "documented_count": 5,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Hausse de 400 € des salaires et pensions",
+       "kind": "Déclaration",
+       "date": "12 sept. 2026",
+       "doc": "Intervention de Selma Labib à la fête de l’Humanité 2026 · NPA-Révolutionnaires, 12 sept. 2026 · discours"
+      },
+      {
+       "title": "Salaires indexés au moins sur l'inflation",
+       "kind": "Déclaration",
+       "date": "12 sept. 2026",
+       "doc": "Intervention de Selma Labib à la fête de l’Humanité 2026 · NPA-Révolutionnaires, 12 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/labib"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 0.3,
+     "scores": [
+      2.64,
+      2.16,
+      0.96,
+      0
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Opposition à la retraite à 67 ans",
+       "kind": "Déclaration",
+       "date": "12 sept. 2026",
+       "doc": "Intervention de Selma Labib à la fête de l’Humanité 2026 · NPA-Révolutionnaires, 12 sept. 2026 · discours"
+      },
+      {
+       "title": "Opposition à la retraite par capitalisation",
+       "kind": "Déclaration",
+       "date": "12 sept. 2026",
+       "doc": "Intervention de Selma Labib à la fête de l’Humanité 2026 · NPA-Révolutionnaires, 12 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/labib"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Régularisation des sans-papiers",
+       "kind": "Déclaration",
+       "date": "12 sept. 2026",
+       "doc": "Intervention de Selma Labib à la fête de l’Humanité 2026 · NPA-Révolutionnaires, 12 sept. 2026 · discours"
+      },
+      {
+       "title": "Liberté de circulation et d'installation",
+       "kind": "Déclaration",
+       "date": "12 sept. 2026",
+       "doc": "Intervention de Selma Labib à la fête de l’Humanité 2026 · NPA-Révolutionnaires, 12 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/labib"
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Dénonciation des violences policières",
+       "kind": "Déclaration",
+       "date": "12 sept. 2026",
+       "doc": "Intervention de Selma Labib à la fête de l’Humanité 2026 · NPA-Révolutionnaires, 12 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/labib"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 0.2,
+     "scores": [
+      2.76,
+      2.04,
+      0.84,
+      0
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Mesures d'urgence financées par les actionnaires et les milliardaires",
+       "kind": "Déclaration",
+       "date": "12 sept. 2026",
+       "doc": "Intervention de Selma Labib à la fête de l’Humanité 2026 · NPA-Révolutionnaires, 12 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/labib"
+    },
+    {
+     "q": 9,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 10,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    }
+   ]
+  },
+  "roussel": {
+   "name": "Fabien Roussel",
+   "party": "Parti communiste français",
+   "documented_count": 8,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Rétablissement de l'échelle mobile des salaires",
+       "kind": "Déclaration",
+       "date": "26 août 2026",
+       "doc": "Université d’été 2026 - Discours de Fabien Roussel · Parti communiste français, 26 août 2026 · discours"
+      },
+      {
+       "title": "Hausse de 5 % de tous les salaires",
+       "kind": "Déclaration",
+       "date": "26 août 2026",
+       "doc": "Université d’été 2026 - Discours de Fabien Roussel · Parti communiste français, 26 août 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/roussel"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Retraite à taux plein à 60 ans",
+       "kind": "Programme",
+       "date": "26 août 2026",
+       "doc": "Cahier « La Sécurité sociale, une ambition communiste » · Parti communiste français · programme"
+      },
+      {
+       "title": "Opposition à la retraite par capitalisation",
+       "kind": "Déclaration",
+       "date": "26 août 2026",
+       "doc": "Cahier « La Sécurité sociale, une ambition communiste » · Parti communiste français · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/roussel"
+    },
+    {
+     "q": 3,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 0.4,
+     "scores": [
+      2.52,
+      2.28,
+      1.08,
+      0
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Nationalisation de TotalEnergies et d'Engie",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL · Parti communiste français, 15 sept. 2026 · discours"
+      },
+      {
+       "title": "500 Md€ sur cinq ans pour la transition écologique",
+       "kind": "Déclaration",
+       "date": "26 août 2026",
+       "doc": "Université d’été 2026 - Discours de Fabien Roussel · Parti communiste français, 26 août 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/roussel"
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Europe « à géométrie choisie »",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Cahier « Paix et défense nationale » · Parti communiste français · programme"
+      },
+      {
+       "title": "Opposition à l'adhésion de l'Ukraine à l'Union européenne",
+       "kind": "Déclaration",
+       "date": "25 févr. 2025",
+       "doc": "« Pour l'agriculture, la première menace, c'est l'Ukraine », affirme Fabien Roussel · Public Sénat, 25 févr. 2025 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/roussel"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 0.8,
+     "scores": [
+      2.04,
+      2.76,
+      1.56,
+      0.36
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Davantage de commissariats",
+       "kind": "Déclaration",
+       "date": "26 août 2026",
+       "doc": "Université d’été 2026 - Discours de Fabien Roussel · Parti communiste français, 26 août 2026 · discours"
+      },
+      {
+       "title": "60 000 recrutements supplémentaires dans la police, la gendarmerie et les douanes",
+       "kind": "Déclaration",
+       "date": "12 nov. 2026",
+       "doc": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics · Public Sénat, 12 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/roussel"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 0.8,
+     "scores": [
+      2.04,
+      2.76,
+      1.56,
+      0.36
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Exonération des héritages inférieurs à 200 000 €",
+       "kind": "Déclaration",
+       "date": "15 sept. 2026",
+       "doc": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL · Parti communiste français, 15 sept. 2026 · discours"
+      },
+      {
+       "title": "Rétablissement de l'ISF",
+       "kind": "Déclaration",
+       "date": "15 sept. 2026",
+       "doc": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL · Parti communiste français, 15 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/roussel"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Recrutement de près de 500 000 fonctionnaires en cinq ans",
+       "kind": "Déclaration",
+       "date": "12 nov. 2026",
+       "doc": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics · Public Sénat, 12 nov. 2026 · presse"
+      },
+      {
+       "title": "Recrutement de 90 000 enseignants en cinq ans",
+       "kind": "Programme",
+       "date": "6 oct. 2026",
+       "doc": "Plan « Jeunesse 2027-2032 » · Fabien Roussel 2027, 6 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/roussel"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 0.7,
+     "scores": [
+      2.16,
+      2.64,
+      1.44,
+      0.24
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "50 % d'ouvriers et d'employés parmi les candidats aux législatives",
+       "kind": "Déclaration",
+       "date": "15 sept. 2026",
+       "doc": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL · Parti communiste français, 15 sept. 2026 · discours"
+      },
+      {
+       "title": "Pouvoirs des agents, usagers et élus sur les services publics",
+       "kind": "Programme",
+       "date": "5 oct. 2026",
+       "doc": "Services publics : notre richesse, notre avenir (tract) · Fabien Roussel 2027, 5 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/roussel"
+    }
+   ]
+  },
+  "glucksmann": {
+   "name": "Raphaël Glucksmann",
+   "party": "Place publique / Parti socialiste",
+   "documented_count": 10,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 0.8,
+     "scores": [
+      2.04,
+      2.76,
+      1.56,
+      0.36
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Hausse du salaire net financée par une taxe sur les 1 % des plus gros héritages",
+       "kind": "Déclaration",
+       "date": "24 août 2026",
+       "doc": "Fiscalité, école, immigration : ce que propose Raphaël Glucksmann · Public Sénat, 24 août 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Départ modulé selon l'espérance de vie en bonne santé",
+       "kind": "Déclaration",
+       "date": "26 mai 2026",
+       "doc": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme · LCP, 26 mai 2026 · presse"
+      },
+      {
+       "title": "Retraite à 62 ans",
+       "kind": "Déclaration",
+       "date": "9 oct. 2026",
+       "doc": "Glucksmann, Faure, Royal, Maurel, Guedj: quelles différences entre les candidats à la primaire socialiste? · LCP, 9 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 1.3,
+     "scores": [
+      1.44,
+      2.64,
+      2.16,
+      0.96
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Convention citoyenne sur l'immigration",
+       "kind": "Déclaration",
+       "date": "26 mai 2026",
+       "doc": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme · LCP, 26 mai 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 0.4,
+     "scores": [
+      2.52,
+      2.28,
+      1.08,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "200 Md€ d'investissements publics pour la transition écologique",
+       "kind": "Déclaration",
+       "date": "9 nov. 2026",
+       "doc": "Glucksmann veut investir 200 milliards dans la transition écologique · Blick (AFP), 9 nov. 2026 · presse"
+      },
+      {
+       "title": "Loi de programmation écologique",
+       "kind": "Déclaration",
+       "date": "9 nov. 2026",
+       "doc": "Glucksmann veut investir 200 milliards dans la transition écologique · Blick (AFP), 9 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 1.3,
+     "scores": [
+      1.44,
+      2.64,
+      2.16,
+      0.96
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Sortie du nucléaire non retenue",
+       "kind": "Déclaration",
+       "date": "23 juin 2025",
+       "doc": "Présidentielle : « Pas candidat » pour le moment, Raphaël Glucksmann « trace » son chemin et défend sa « vision pour le pays » · Public Sénat, 23 juin 2025 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 0,
+     "scores": [
+      3,
+      1.8,
+      0.6,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Plan de souveraineté européenne",
+       "kind": "Déclaration",
+       "date": "26 mai 2026",
+       "doc": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme · LCP, 26 mai 2026 · presse"
+      },
+      {
+       "title": "Suppression du droit de veto au sein de l'Union européenne",
+       "kind": "Déclaration",
+       "date": "26 mai 2026",
+       "doc": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme · LCP, 26 mai 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Présence policière continue sur le terrain, notamment dans les quartiers populaires",
+       "kind": "Déclaration",
+       "date": "12 nov. 2026",
+       "doc": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics · Public Sénat, 12 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 0.7,
+     "scores": [
+      2.16,
+      2.64,
+      1.44,
+      0.24
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Taxation des hauts patrimoines",
+       "kind": "Déclaration",
+       "date": "4 oct. 2026",
+       "doc": "Primaire de la gauche : Mélenchon toujours au centre des débats · Sud Radio, 4 oct. 2026 · presse"
+      },
+      {
+       "title": "Taxation des très grands héritages",
+       "kind": "Déclaration",
+       "date": "4 oct. 2026",
+       "doc": "Primaire de la gauche : Mélenchon toujours au centre des débats · Sud Radio, 4 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 0.8,
+     "scores": [
+      2.04,
+      2.76,
+      1.56,
+      0.36
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Redressement des comptes par des économies et la taxation des hauts patrimoines",
+       "kind": "Déclaration",
+       "date": "27 août 2026",
+       "doc": "Dette, retraites, fiscalité… que retenir du premier débat des candidats à l’élection présidentielle ? · Public Sénat, 27 août 2026 · presse"
+      },
+      {
+       "title": "Plus de personnels auprès des élèves, moins de postes administratifs",
+       "kind": "Déclaration",
+       "date": "26 mai 2026",
+       "doc": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme · LCP, 26 mai 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 0.8,
+     "scores": [
+      2.04,
+      2.76,
+      1.56,
+      0.36
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Inscription de la « République écologique » dans la Constitution",
+       "kind": "Déclaration",
+       "date": "9 nov. 2026",
+       "doc": "Glucksmann veut investir 200 milliards dans la transition écologique · Blick (AFP), 9 nov. 2026 · presse"
+      },
+      {
+       "title": "Proclamation constitutionnelle d'un « état d'urgence écologique »",
+       "kind": "Déclaration",
+       "date": "9 nov. 2026",
+       "doc": "Glucksmann veut investir 200 milliards dans la transition écologique · Blick (AFP), 9 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/glucksmann"
+    }
+   ]
+  },
+  "branco": {
+   "name": "Juan Branco",
+   "party": "Les Ruches",
+   "documented_count": 9,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "SMIC déconcentré avec un seuil national de 1 500 € nets",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Alignement des régimes de retraite",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Régularisations sur critères",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      },
+      {
+       "title": "Traitement de l'asile au niveau consulaire et asile à deux niveaux",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Nationalisation du marché de l'électricité",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      },
+      {
+       "title": "Abolition des zones à faibles émissions",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Référendum sur la sortie de l'Union européenne et de l'euro",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      },
+      {
+       "title": "Blocage des négociations de traités de libre-échange",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 0.7,
+     "scores": [
+      2.16,
+      2.64,
+      1.44,
+      0.24
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Police placée sous l'autorité des communes",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      },
+      {
+       "title": "Suppression des BAC au profit d'une police de proximité",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 0.9,
+     "scores": [
+      1.92,
+      2.88,
+      1.68,
+      0.48
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Réforme des droits de succession : exonération pour 90 % des foyers, taxation forte des très gros héritages",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      },
+      {
+       "title": "Rétablissement de l'impôt de solidarité sur la fortune",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 1.2,
+     "scores": [
+      1.56,
+      2.76,
+      2.04,
+      0.84
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Suppression des agences régionales de santé",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 0.5,
+     "scores": [
+      2.4,
+      2.4,
+      1.2,
+      0
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Mandats révocables et impératifs",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      },
+      {
+       "title": "Référendum d'initiative citoyenne",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Le Projet 2027 — Programme en 6 piliers · Les Ruches · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/branco"
+    }
+   ]
+  },
+  "polony": {
+   "name": "Natacha Polony",
+   "party": "Nous sommes la France",
+   "documented_count": 7,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 0.5,
+     "scores": [
+      2.4,
+      2.4,
+      1.2,
+      0
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Hausse des salaires de 20 à 30 %",
+       "kind": "Déclaration",
+       "date": "14 oct. 2026",
+       "doc": "Natacha Polony annonce sa candidature à l’élection présidentielle · LCP, 14 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/polony"
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Départ du territoire des étrangers qui enfreignent les règles",
+       "kind": "Déclaration",
+       "date": "15 sept. 2026",
+       "doc": "Natacha Polony : \"Le RN ne dit pas des choses fausses sur tout\" · Sud Radio, 15 sept. 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/polony"
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Soutien au nucléaire",
+       "kind": "Déclaration",
+       "date": "15 sept. 2026",
+       "doc": "Natacha Polony : \"Le RN ne dit pas des choses fausses sur tout\" · Sud Radio, 15 sept. 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/polony"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Contribution française au budget européen conditionnée",
+       "kind": "Déclaration",
+       "date": "15 sept. 2026",
+       "doc": "Natacha Polony : \"Le RN ne dit pas des choses fausses sur tout\" · Sud Radio, 15 sept. 2026 · entretien"
+      },
+      {
+       "title": "Préférence communautaire dans les échanges",
+       "kind": "Déclaration",
+       "date": "14 oct. 2026",
+       "doc": "Natacha Polony candidate : son projet pour l’agriculture · Pleinchamp, 14 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/polony"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Centres éducatifs fermés pour les jeunes qui commencent à dériver",
+       "kind": "Déclaration",
+       "date": "14 oct. 2026",
+       "doc": "Présidentielle 2027 : les propositions chocs de Natacha Polony pour sortir de la crise lycéenne et étudiante · Sud Radio, 14 oct. 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/polony"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 0.7,
+     "scores": [
+      2.16,
+      2.64,
+      1.44,
+      0.24
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Taxe sur les superprofits des groupes pétroliers",
+       "kind": "Déclaration",
+       "date": "15 sept. 2026",
+       "doc": "Natacha Polony : \"Le RN ne dit pas des choses fausses sur tout\" · Sud Radio, 15 sept. 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/polony"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 0.7,
+     "scores": [
+      2.16,
+      2.64,
+      1.44,
+      0.24
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Salaires des enseignants augmentés de 20 à 30 %",
+       "kind": "Déclaration",
+       "date": "14 oct. 2026",
+       "doc": "Présidentielle 2027 : les propositions chocs de Natacha Polony pour sortir de la crise lycéenne et étudiante · Sud Radio, 14 oct. 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/polony"
+    },
+    {
+     "q": 10,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    }
+   ]
+  },
+  "villepin": {
+   "name": "Dominique de Villepin",
+   "party": "La France humaniste",
+   "documented_count": 8,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Bascule de plus de 200 Md€ de cotisations vers la CSG",
+       "kind": "Programme",
+       "date": "28 août 2026",
+       "doc": "Big Bang : La règle républicaine · La France humaniste, 28 août 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/villepin"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 2.2,
+     "scores": [
+      0.36,
+      1.56,
+      2.76,
+      2.04
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Conférence sociale puis référendum sur les retraites",
+       "kind": "Programme",
+       "date": "24 mai 2026",
+       "doc": "Le chemin gaulliste · La France humaniste, 24 mai 2026 · programme"
+      },
+      {
+       "title": "Suppression de l'âge légal au profit d'une durée de cotisation",
+       "kind": "Déclaration",
+       "date": "27 mars 2026",
+       "doc": "Le moment français (discours à la Sorbonne) · La France humaniste, 27 mars 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/villepin"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 1.5,
+     "scores": [
+      1.2,
+      2.4,
+      2.4,
+      1.2
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Accueil conditionné à l'acceptation des retours par les pays d'origine",
+       "kind": "Déclaration",
+       "date": "27 mars 2026",
+       "doc": "Le moment français (discours à la Sorbonne) · La France humaniste, 27 mars 2026 · discours"
+      },
+      {
+       "title": "Intégration par la langue, la formation et la répartition sur le territoire",
+       "kind": "Déclaration",
+       "date": "27 mars 2026",
+       "doc": "Le moment français (discours à la Sorbonne) · La France humaniste, 27 mars 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/villepin"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 1.3,
+     "scores": [
+      1.44,
+      2.64,
+      2.16,
+      0.96
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Éolien en mer industrialisé",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Programme économique de Dominique de Villepin : 20 propositions · La France humaniste · programme"
+      },
+      {
+       "title": "Un million de voitures électriques en leasing social et un million de pompes à chaleur",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Programme économique de Dominique de Villepin : 20 propositions · La France humaniste · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/villepin"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Six réacteurs EPR2",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Programme économique de Dominique de Villepin : 20 propositions · La France humaniste · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/villepin"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Harmonisation de l'assiette de l'impôt sur les sociétés",
+       "kind": "Programme",
+       "date": "6 mars 2026",
+       "doc": "Le moment européen : manifeste pour une Europe souveraine · La France humaniste, 6 mars 2026 · programme"
+      },
+      {
+       "title": "Conseil de sécurité européen à cinq États",
+       "kind": "Programme",
+       "date": "6 mars 2026",
+       "doc": "Le moment européen : manifeste pour une Europe souveraine · La France humaniste, 6 mars 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/villepin"
+    },
+    {
+     "q": 7,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 1.5,
+     "scores": [
+      1.2,
+      2.4,
+      2.4,
+      1.2
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Impôt unique sur le patrimoine à partir de 2,2 M€",
+       "kind": "Programme",
+       "date": "28 août 2026",
+       "doc": "Big Bang : La règle républicaine · La France humaniste, 28 août 2026 · programme"
+      },
+      {
+       "title": "Successions davantage imposées, transmissions de son vivant défiscalisées",
+       "kind": "Programme",
+       "date": "28 août 2026",
+       "doc": "Big Bang : La règle républicaine · La France humaniste, 28 août 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/villepin"
+    },
+    {
+     "q": 9,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Référendum d'initiative citoyenne préparé par une convention citoyenne permanente",
+       "kind": "Déclaration",
+       "date": "27 mars 2026",
+       "doc": "Le moment français (discours à la Sorbonne) · La France humaniste, 27 mars 2026 · discours"
+      },
+      {
+       "title": "Organisation d'« États généraux de la République » et de consultations locales dans les communes",
+       "kind": "Déclaration",
+       "date": "21 oct. 2026",
+       "doc": "Villepin appelle les candidats à la présidentielle à se réunir via \"une plateforme commune anticrise\" · L'Info Durable (AFP), 21 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/villepin"
+    }
+   ]
+  },
+  "attal": {
+   "name": "Gabriel Attal",
+   "party": "Renaissance",
+   "documented_count": 10,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "« Choc salarial » par la baisse des cotisations salariales",
+       "kind": "Déclaration",
+       "date": "29 juin 2025",
+       "doc": "Gabriel Attal propose de réformer le système des retraites sans âge légal de départ · franceinfo, 29 juin 2025 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Suppression de l'âge légal au profit de la durée de cotisation",
+       "kind": "Déclaration",
+       "date": "29 juin 2025",
+       "doc": "Gabriel Attal propose de réformer le système des retraites sans âge légal de départ · franceinfo, 29 juin 2025 · presse"
+      },
+      {
+       "title": "50 % de l'intéressement et de la participation orientés vers l'épargne retraite",
+       "kind": "Déclaration",
+       "date": "29 sept. 2026",
+       "doc": "Aux Assises de l'AFER, Gabriel Attal défend une épargne qui finance l'économie française · Gabriel Attal Président (site de campagne), 29 sept. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Quotas d'immigration par métier, secteur et origine fixés par le Parlement",
+       "kind": "Déclaration",
+       "date": "11 août 2026",
+       "doc": "Immigration : Gabriel Attal veut des quotas par métier et par origine géographique · 21News, 11 août 2026 · presse"
+      },
+      {
+       "title": "« Préférence travail » dans l'immigration",
+       "kind": "Déclaration",
+       "date": "26 mai 2026",
+       "doc": "Programme de Gabriel Attal, frontières · Site de campagne de Gabriel Attal · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Objectif d'une voiture électrique française à 10 000 €",
+       "kind": "Programme",
+       "date": "11 oct. 2026",
+       "doc": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France. · Gabriel Attal Président (site de campagne), 11 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Construction de 14 nouveaux réacteurs nucléaires",
+       "kind": "Programme",
+       "date": "11 oct. 2026",
+       "doc": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France. · Gabriel Attal Président (site de campagne), 11 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 0.5,
+     "scores": [
+      2.4,
+      2.4,
+      1.2,
+      0
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Investissements européens communs entre pays volontaires",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Programme de Gabriel Attal, frontières · Site de campagne de Gabriel Attal · programme"
+      },
+      {
+       "title": "« États-Unis d'Europe » autour d'un noyau de pays volontaires",
+       "kind": "Déclaration",
+       "date": "17 sept. 2026",
+       "doc": "Gabriel Attal veut construire « les Etats-Unis d’Europe », proposition choc pour « relancer l’idéal européen » · Public Sénat, 17 sept. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Fin des remises automatiques de peine",
+       "kind": "Déclaration",
+       "date": "2 août 2026",
+       "doc": "Dans le JDD : Gabriel Attal veut proposer « la plus grande réforme institutionnelle depuis 1958 » · Gabriel Attal Président (site de campagne), 2 août 2026 · entretien"
+      },
+      {
+       "title": "Suppression du juge de l'application des peines",
+       "kind": "Déclaration",
+       "date": "2 août 2026",
+       "doc": "Dans le JDD : Gabriel Attal veut proposer « la plus grande réforme institutionnelle depuis 1958 » · Gabriel Attal Président (site de campagne), 2 août 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Pas de hausse de la fiscalité de l'assurance-vie",
+       "kind": "Déclaration",
+       "date": "29 sept. 2026",
+       "doc": "Aux Assises de l'AFER, Gabriel Attal défend une épargne qui finance l'économie française · Gabriel Attal Président (site de campagne), 29 sept. 2026 · discours"
+      },
+      {
+       "title": "Aucune hausse d'impôts",
+       "kind": "Déclaration",
+       "date": "3 juil. 2026",
+       "doc": "Gabriel Attal propose 100 000 fonctionnaires en moins et l’impunité zéro pour les ministres dépensiers · Acteurs publics, 3 juil. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 2.7,
+     "scores": [
+      0,
+      0.96,
+      2.16,
+      2.64
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "150 Md€ d'économies d'ici 2032",
+       "kind": null,
+       "date": null,
+       "doc": null
+      },
+      {
+       "title": "« Frein d'urgence » de 20 Md€ d'économies dès l'élection",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Journée référendaire annuelle",
+       "kind": "Déclaration",
+       "date": "2 août 2026",
+       "doc": "Dans le JDD : Gabriel Attal veut proposer « la plus grande réforme institutionnelle depuis 1958 » · Gabriel Attal Président (site de campagne), 2 août 2026 · entretien"
+      },
+      {
+       "title": "Recours facilité aux référendums locaux",
+       "kind": "Déclaration",
+       "date": "2 août 2026",
+       "doc": "Dans le JDD : Gabriel Attal veut proposer « la plus grande réforme institutionnelle depuis 1958 » · Gabriel Attal Président (site de campagne), 2 août 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/attal"
+    }
+   ]
+  },
+  "philippe": {
+   "name": "Édouard Philippe",
+   "party": "Horizons",
+   "documented_count": 10,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 2.7,
+     "scores": [
+      0,
+      0.96,
+      2.16,
+      2.64
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Heures travaillées en plus exonérées de cotisations et d'impôt sur le revenu",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus prospère » · Site d'Édouard Philippe · programme"
+      },
+      {
+       "title": "Opposition à une hausse du SMIC",
+       "kind": null,
+       "date": null,
+       "doc": null
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Retraite à 65 ans et 45 ans de cotisation",
+       "kind": "Déclaration",
+       "date": "30 sept. 2026",
+       "doc": "Retraites: Édouard Philippe veut porter l’âge de départ à 65 ans et la durée de cotisation à 45 ans · LCP, 30 sept. 2026 · presse"
+      },
+      {
+       "title": "Maintien de départs avant 65 ans pour raisons de santé et carrières longues",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus prospère » · Site d'Édouard Philippe · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Suspension du regroupement familial",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus sûre » · Site d'Édouard Philippe · programme"
+      },
+      {
+       "title": "« Verrou Schengen » sur les régularisations massives",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus prospère » · Site d'Édouard Philippe · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 1.7,
+     "scores": [
+      0.96,
+      2.16,
+      2.64,
+      1.44
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Fonds d'adaptation au changement climatique de 2 Md€ par an",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Pour une France plus conquérante · Site d'Édouard Philippe · programme"
+      },
+      {
+       "title": "Prix du carbone aux frontières européennes",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Pour une France plus conquérante · Site d'Édouard Philippe · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Huit EPR en plus des six prévus",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Pour une France plus conquérante · Site d'Édouard Philippe · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 0.8,
+     "scores": [
+      2.04,
+      2.76,
+      1.56,
+      0.36
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Union des marchés de capitaux",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus prospère » · Site d'Édouard Philippe · programme"
+      },
+      {
+       "title": "Suppression des spécifications nationales dans le marché unique",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus prospère » · Site d'Édouard Philippe · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Interdictions administratives de paraître et obligations de pointage avant certaines manifestations",
+       "kind": "Déclaration",
+       "date": "27 oct. 2026",
+       "doc": "Présidentielle 2027 : Édouard Philippe veut \"diviser l’immigration légale par deux\" face à \"l’échec de l’intégration\" · Orange Actualités (6Médias, avec L'Express), 27 oct. 2026 · presse"
+      },
+      {
+       "title": "Pouvoir de sanction pénale des maires pour les petites infractions",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus sûre » · Site d'Édouard Philippe · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 2.2,
+     "scores": [
+      0.36,
+      1.56,
+      2.76,
+      2.04
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Impôt sur le revenu supprimé pendant les trois premières années de l'enfant pour les classes moyennes",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Pour une France plus attentive à ses enfants · Site d'Édouard Philippe · programme"
+      },
+      {
+       "title": "Moratoire normatif et fiscal sur le quinquennat",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus prospère » · Site d'Édouard Philippe · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Effort de redressement réparti entre dépenses sociales, État et croissance",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus prospère » · Site d'Édouard Philippe · programme"
+      },
+      {
+       "title": "Fusion et suppression d'opérateurs et d'agences de l'État",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Édouard Philippe, « Pour une France plus prospère » · Site d'Édouard Philippe · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Votations annuelles sur de grandes orientations",
+       "kind": "Déclaration",
+       "date": "9 déc. 2026",
+       "doc": "\"Le pari de la vérité\" : le livre-programme d'Édouard Philippe pour espérer redonner un second souffle à sa candidature · Sud Radio (AFP), 9 déc. 2026 · presse"
+      },
+      {
+       "title": "Une vingtaine d'ordonnances dès juillet 2027",
+       "kind": "Déclaration",
+       "date": "9 oct. 2026",
+       "doc": "Édouard Philippe mise sur le travail · Euronews, 9 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippe"
+    }
+   ]
+  },
+  "retailleau": {
+   "name": "Bruno Retailleau",
+   "party": "Les Républicains",
+   "documented_count": 10,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "500 € par an rendus à chaque salarié par la baisse des cotisations",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, travail et famille · Site de campagne de Bruno Retailleau · programme"
+      },
+      {
+       "title": "Suppression des certificats d'économies d'énergie pour baisser le prix des carburants",
+       "kind": "Déclaration",
+       "date": "15 sept. 2026",
+       "doc": "Logement : Bruno Retailleau propose de déduire de l'impôt, les intérêts d'emprunt pour un prêt immobilier, en fonction du nombre d'enfants · Public Sénat, 15 sept. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 2.8,
+     "scores": [
+      0,
+      0.84,
+      2.04,
+      2.76
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Départ possible dès 63 ans avec décote, taux plein à 65 ans",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, retraites · Site de campagne de Bruno Retailleau · programme"
+      },
+      {
+       "title": "Capital retraite par capitalisation",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, retraites · Site de campagne de Bruno Retailleau · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 2.6,
+     "scores": [
+      0,
+      1.08,
+      2.28,
+      2.52
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Fin du droit du sol par référendum",
+       "kind": "Programme",
+       "date": "12 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, institutions · Site de campagne de Bruno Retailleau · programme"
+      },
+      {
+       "title": "Quotas d'immigration",
+       "kind": "Programme",
+       "date": "12 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, institutions · Site de campagne de Bruno Retailleau · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Fin des subventions à l'éolien",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Projet de Bruno Retailleau, électricité · Site de campagne de Bruno Retailleau · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Contrat de long terme de 30 TWh d'électricité nucléaire pour l'industrie",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, industrie et entreprises · Site de campagne de Bruno Retailleau · programme"
+      },
+      {
+       "title": "Réacteurs nucléaires prolongés à 80 ans et construction d'EPR2",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, électricité · Site de campagne de Bruno Retailleau · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 2.2,
+     "scores": [
+      0.36,
+      1.56,
+      2.76,
+      2.04
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Clause de sauvegarde constitutionnelle",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, institutions · Site de campagne de Bruno Retailleau · programme"
+      },
+      {
+       "title": "Droit de l'UE écarté quand il excède ses compétences",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, institutions · Site de campagne de Bruno Retailleau · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Droit à la sécurité inscrit dans la Constitution",
+       "kind": "Programme",
+       "date": "13 févr. 2026",
+       "doc": "Référendum sur l’immigration, primauté du droit national : le projet de Bruno Retailleau est-il faisable ? · Public Sénat, 13 févr. 2026 · presse"
+      },
+      {
+       "title": "Réforme pénale par référendum",
+       "kind": "Déclaration",
+       "date": "13 févr. 2026",
+       "doc": "Référendum sur l’immigration, primauté du droit national : le projet de Bruno Retailleau est-il faisable ? · Public Sénat, 13 févr. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Baisse de 21 Md€ des impôts des ménages",
+       "kind": "Déclaration",
+       "date": "12 oct. 2026",
+       "doc": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu · Public Sénat, 12 oct. 2026 · presse"
+      },
+      {
+       "title": "Baisse de 30 Md€ des impôts des entreprises",
+       "kind": "Déclaration",
+       "date": "12 oct. 2026",
+       "doc": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu · Public Sénat, 12 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "197 Md€ d'économies sur cinq ans",
+       "kind": "Programme",
+       "date": "12 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, comptes publics · Site de campagne de Bruno Retailleau · programme"
+      },
+      {
+       "title": "Effort de 10 Md€ demandé aux grandes collectivités",
+       "kind": "Déclaration",
+       "date": "12 oct. 2026",
+       "doc": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu · Public Sénat, 12 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 2.2,
+     "scores": [
+      0.36,
+      1.56,
+      2.76,
+      2.04
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Référendum ouvert à toutes les matières législatives",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, institutions · Site de campagne de Bruno Retailleau · programme"
+      },
+      {
+       "title": "Abaissement du seuil du référendum d'initiative partagée",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Projet de Bruno Retailleau, « Pour le peuple et par le peuple » (institutions) · Site de campagne de Bruno Retailleau · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/retailleau"
+    }
+   ]
+  },
+  "lisnard": {
+   "name": "David Lisnard",
+   "party": "Nouvelle Énergie",
+   "documented_count": 10,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 2.7,
+     "scores": [
+      0,
+      0.96,
+      2.16,
+      2.64
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Baisse des cotisations pour augmenter le salaire net",
+       "kind": null,
+       "date": null,
+       "doc": null
+      },
+      {
+       "title": "Baisse des taxes sur les carburants",
+       "kind": "Déclaration",
+       "date": "27 mai 2026",
+       "doc": "« Aujourd'hui en France, on dépouille les actifs au profit des inactifs », dénonce David Lisnard · Europe 1, 27 mai 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Âge légal à 65 ans et socle de retraite par répartition",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Réussir une nouvelle ambition française (L'ambition française de David Lisnard) · Nouvelle Énergie · programme"
+      },
+      {
+       "title": "Agence centrale publique de retraite remplaçant les caisses actuelles",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Réussir une nouvelle ambition française (L'ambition française de David Lisnard) · Nouvelle Énergie · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 2.8,
+     "scores": [
+      0,
+      0.84,
+      2.04,
+      2.76
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Fin de toute régularisation après une entrée clandestine",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Réussir une nouvelle ambition française (L'ambition française de David Lisnard) · Nouvelle Énergie · programme"
+      },
+      {
+       "title": "Nombre de titres de séjour divisé par huit",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Immigration : le projet de David Lisnard · Nouvelle Énergie · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 2.7,
+     "scores": [
+      0,
+      0.96,
+      2.16,
+      2.64
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Fiscalité carbone à prélèvements totaux constants",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Générer un renouveau civique (Le renouveau civique de David Lisnard) · Nouvelle Énergie · programme"
+      },
+      {
+       "title": "Suppression des zones à faibles émissions",
+       "kind": "Déclaration",
+       "date": "4 juil. 2026",
+       "doc": "Grand meeting de David Lisnard à Saint-Raphaël · David Lisnard (YouTube), 4 juil. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Prolongation des réacteurs, nouveaux EPR et petits réacteurs modulaires",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Générer un renouveau civique (Le renouveau civique de David Lisnard) · Nouvelle Énergie · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Dérogation européenne en matière d'asile et d'immigration",
+       "kind": "Déclaration",
+       "date": "17 juin 2026",
+       "doc": "Discours de Bayeux · Nouvelle Énergie, 17 juin 2026 · discours"
+      },
+      {
+       "title": "Sortie de la CEDH en dernier recours",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Immigration : le projet de David Lisnard · Nouvelle Énergie · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Police territoriale décentralisée et secrétariat d'État à la Sécurité intérieure",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Réussir une nouvelle ambition française (L'ambition française de David Lisnard) · Nouvelle Énergie · programme"
+      },
+      {
+       "title": "Armement et accès aux fichiers pour les polices municipales volontaires",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Sécurité : le projet de David Lisnard · Nouvelle Énergie · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 2.7,
+     "scores": [
+      0,
+      0.96,
+      2.16,
+      2.64
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Transmission des entreprises exonérée de droits de succession",
+       "kind": "Déclaration",
+       "date": "31 août 2026",
+       "doc": "INTÉGRALE - Discours de la Gagne de David Lisnard · Nouvelle Énergie avec David Lisnard (YouTube), 31 août 2026 · discours"
+      },
+      {
+       "title": "Alignement par la baisse de la CSG des actifs sur celle des inactifs",
+       "kind": "Déclaration",
+       "date": "31 août 2026",
+       "doc": "INTÉGRALE - Discours de la Gagne de David Lisnard · Nouvelle Énergie avec David Lisnard (YouTube), 31 août 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 2.6,
+     "scores": [
+      0,
+      1.08,
+      2.28,
+      2.52
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "80 Md€ d'économies la première année, 200 Md€ sur le quinquennat",
+       "kind": "Déclaration",
+       "date": "27 mai 2026",
+       "doc": "« Aujourd'hui en France, on dépouille les actifs au profit des inactifs », dénonce David Lisnard · Europe 1, 27 mai 2026 · entretien"
+      },
+      {
+       "title": "Répartition des économies : 60 % aux actifs, 20 % aux entreprises, 20 % à la dette",
+       "kind": "Déclaration",
+       "date": "21 janv. 2026",
+       "doc": "Meeting de David Lisnard à Paris ! · David Lisnard (YouTube), 21 janv. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 1.7,
+     "scores": [
+      0.96,
+      2.16,
+      2.64,
+      1.44
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Référendum ouvert à tous les sujets",
+       "kind": "Déclaration",
+       "date": "17 juin 2026",
+       "doc": "Discours de Bayeux · Nouvelle Énergie, 17 juin 2026 · discours"
+      },
+      {
+       "title": "Révision de la Constitution directement par référendum",
+       "kind": "Déclaration",
+       "date": "17 juin 2026",
+       "doc": "Discours de Bayeux · Nouvelle Énergie, 17 juin 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lisnard"
+    }
+   ]
+  },
+  "lepen": {
+   "name": "Marine Le Pen",
+   "party": "Rassemblement national",
+   "documented_count": 10,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 1.5,
+     "scores": [
+      1.2,
+      2.4,
+      2.4,
+      1.2
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Hausse de 10 % des salaires exonérée de cotisations patronales",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "La France entreprend – Projet de Marine Le Pen · Rassemblement national · programme"
+      },
+      {
+       "title": "Interdiction des minima de branche inférieurs au SMIC",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "La France entreprend – Projet de Marine Le Pen · Rassemblement national · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 1.3,
+     "scores": [
+      1.44,
+      2.64,
+      2.16,
+      0.96
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Retraite à 62 ans, 60 ans pour les carrières commencées avant 20 ans",
+       "kind": "Déclaration",
+       "date": "27 août 2026",
+       "doc": "Retraites, dette de l’Etat : Marine Le Pen présente ses réformes économiques · Sud Radio, 28 août 2026 · presse"
+      },
+      {
+       "title": "Âge du taux plein en cinq paliers de 60 à 62 ans selon l'âge du premier emploi stable",
+       "kind": "Déclaration",
+       "date": "17 nov. 2026",
+       "doc": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? · Public Sénat, 17 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Interdiction de principe des régularisations d'étrangers en situation irrégulière",
+       "kind": "Programme",
+       "date": "25 janv. 2024",
+       "doc": "Proposition de loi constitutionnelle Citoyenneté-Identité-Immigration (n° 2120), présentée par Mme Marine Le Pen et les membres du groupe Rassemblement national · Assemblée nationale, 25 janv. 2024 · officiel"
+      },
+      {
+       "title": "Suppression du droit du sol",
+       "kind": "Programme",
+       "date": "25 janv. 2024",
+       "doc": "Proposition de loi constitutionnelle Citoyenneté-Identité-Immigration (n° 2120), présentée par Mme Marine Le Pen et les membres du groupe Rassemblement national · Assemblée nationale, 25 janv. 2024 · officiel"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Abandon du développement de l'éolien",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "La France entreprend – Projet de Marine Le Pen · Rassemblement national · programme"
+      },
+      {
+       "title": "Suppression des tarifs préférentiels de rachat de l'électricité éolienne et solaire",
+       "kind": "Programme",
+       "date": "23 oct. 2025",
+       "doc": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025 · Rassemblement national, 23 oct. 2025 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Construction de 20 EPR2 d'ici 2045 et filière de petits réacteurs",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "La France entreprend – Projet de Marine Le Pen · Rassemblement national · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 2.3,
+     "scores": [
+      0.24,
+      1.44,
+      2.64,
+      2.16
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Primauté de la Constitution sur le droit international et européen",
+       "kind": "Programme",
+       "date": "25 janv. 2024",
+       "doc": "Proposition de loi constitutionnelle Citoyenneté-Identité-Immigration (n° 2120), présentée par Mme Marine Le Pen et les membres du groupe Rassemblement national · Assemblée nationale, 25 janv. 2024 · officiel"
+      },
+      {
+       "title": "Baisse de la contribution française au budget de l'Union européenne",
+       "kind": "Programme",
+       "date": "23 oct. 2025",
+       "doc": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025 · Rassemblement national, 23 oct. 2025 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 2.7,
+     "scores": [
+      0,
+      0.96,
+      2.16,
+      2.64
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Expulsion du logement social des familles jugées délinquantes",
+       "kind": "Déclaration",
+       "date": "13 sept. 2026",
+       "doc": "Programme et communication : que vaut la rentrée de Le Pen ? · Sud Radio, 14 sept. 2026 · presse"
+      },
+      {
+       "title": "Aggravation des peines pour recel de violation du secret de l'enquête et de l'instruction",
+       "kind": "Déclaration",
+       "date": "27 nov. 2026",
+       "doc": "Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction · LCP, 27 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Impôt sur la fortune financière à la place de l'IFI",
+       "kind": "Programme",
+       "date": "23 oct. 2025",
+       "doc": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025 · Rassemblement national, 23 oct. 2025 · programme"
+      },
+      {
+       "title": "Exonération d'impôt sur le revenu pour les moins de 30 ans",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "La France entreprend – Projet de Marine Le Pen · Rassemblement national · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 2.8,
+     "scores": [
+      0,
+      0.84,
+      2.04,
+      2.76
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "140 Md€ d'économies d'ici 2032",
+       "kind": null,
+       "date": null,
+       "doc": null
+      },
+      {
+       "title": "Réduction d'au moins 200 000 postes dans les agences et organismes publics",
+       "kind": "Déclaration",
+       "date": "6 oct. 2026",
+       "doc": "Présidentielle : en quête de crédibilité budgétaire, Le Pen promet un « effort radical » de « 140 milliards net » · Sud Radio, 6 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Référendums sur la règle d'or budgétaire et sur l'immigration",
+       "kind": "Déclaration",
+       "date": "19 août 2026",
+       "doc": "140 milliards d’euros d’économies d’ici 2032 : « l’effort radical » proposé par Marine Le Pen pour « redresser » les finances publiques · Public Sénat, 6 oct. 2026 · presse"
+      },
+      {
+       "title": "Référendum sur la réforme des retraites sans majorité absolue",
+       "kind": "Déclaration",
+       "date": "17 nov. 2026",
+       "doc": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? · Public Sénat, 17 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lepen"
+    }
+   ]
+  },
+  "zemmour": {
+   "name": "Éric Zemmour",
+   "party": "Reconquête",
+   "documented_count": 7,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Expulsion des étrangers après un an de chômage",
+       "kind": "Déclaration",
+       "date": "17 sept. 2026",
+       "doc": "Eric Zemmour confirme sa candidature à l'élection présidentielle française · Paris Match Belgique (Belga), 18 sept. 2026 · presse"
+      },
+      {
+       "title": "Renvoi des étrangers en situation irrégulière",
+       "kind": "Déclaration",
+       "date": "17 sept. 2026",
+       "doc": "Eric Zemmour confirme sa candidature à l'élection présidentielle française · Paris Match Belgique (Belga), 18 sept. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/zemmour"
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 2.7,
+     "scores": [
+      0,
+      0.96,
+      2.16,
+      2.64
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Relance du nucléaire",
+       "kind": "Déclaration",
+       "date": "13 sept. 2026",
+       "doc": "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027 · Boulevard Voltaire, 13 sept. 2026 · presse"
+      },
+      {
+       "title": "Surplus d'électricité nucléaire réservé aux infrastructures d'IA",
+       "kind": "Déclaration",
+       "date": "13 sept. 2026",
+       "doc": "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027 · Boulevard Voltaire, 13 sept. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/zemmour"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 2.2,
+     "scores": [
+      0.36,
+      1.56,
+      2.76,
+      2.04
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Budget de l'Union européenne ramené à son niveau d'avant 2020",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "140 milliards d’économies par an : le plan de Sarah Knafo · budget2027.fr · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/zemmour"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Peines planchers",
+       "kind": "Déclaration",
+       "date": "12 nov. 2026",
+       "doc": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics · Public Sénat, 12 nov. 2026 · presse"
+      },
+      {
+       "title": "Suppression des aménagements de peine",
+       "kind": "Déclaration",
+       "date": "12 nov. 2026",
+       "doc": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics · Public Sénat, 12 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/zemmour"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Abolition des droits de succession",
+       "kind": "Déclaration",
+       "date": "7 oct. 2026",
+       "doc": "Éric Zemmour et la production · Agra, 7 oct. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/zemmour"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "140 Md€ d'économies par an",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "140 milliards d’économies par an : le plan de Sarah Knafo · budget2027.fr · programme"
+      },
+      {
+       "title": "Plan de redressement des finances publiques de 280 Md€",
+       "kind": "Déclaration",
+       "date": "10 nov. 2026",
+       "doc": "Éric Zemmour confirme sa candidature à l'élection présidentielle de 2027 · Quartz (édition française), 10 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/zemmour"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Privatisation de l'audiovisuel public",
+       "kind": "Déclaration",
+       "date": "7 déc. 2026",
+       "doc": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer · Public Sénat, 7 déc. 2026 · presse"
+      },
+      {
+       "title": "Suppression de l'Arcom",
+       "kind": "Déclaration",
+       "date": "7 déc. 2026",
+       "doc": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer · Public Sénat, 7 déc. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/zemmour"
+    }
+   ]
+  },
+  "philippot": {
+   "name": "Florian Philippot",
+   "party": "Les Patriotes",
+   "documented_count": 9,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Possibilité d'abaisser l'âge de départ à la retraite",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 2.8,
+     "scores": [
+      0,
+      0.84,
+      2.04,
+      2.76
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Nationalité conditionnée à la maîtrise du français et à l'assimilation",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      },
+      {
+       "title": "Dissolution de Frontex",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Moratoire total sur l'éolien et démantèlement des éoliennes",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      },
+      {
+       "title": "Renationalisation des autoroutes",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "medium",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Plan d'investissement massif dans le nucléaire de nouvelle génération et l'hydroélectricité",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Sortie de la Convention européenne des droits de l'homme",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      },
+      {
+       "title": "Fin de la contribution française au budget européen",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Police de proximité",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      },
+      {
+       "title": "Fin des réductions automatiques de peine",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 1.5,
+     "scores": [
+      1.2,
+      2.4,
+      2.4,
+      1.2
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Moindre taxation des petits héritages",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      },
+      {
+       "title": "Allègement fiscal pour les indépendants et les TPE",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 1.8,
+     "scores": [
+      0.84,
+      2.04,
+      2.76,
+      1.56
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "60 Md€ d'économies par an",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      },
+      {
+       "title": "Autorité et revalorisation salariale des enseignants",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 1.2,
+     "scores": [
+      1.56,
+      2.76,
+      2.04,
+      0.84
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Référendum d'initiative citoyenne sur tout sujet",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      },
+      {
+       "title": "Révision de la Constitution par référendum uniquement",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version) · Les Patriotes, 15 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/philippot"
+    }
+   ]
+  },
+  "dupontaignan": {
+   "name": "Nicolas Dupont-Aignan",
+   "party": "Debout la France",
+   "documented_count": 10,
+   "tier": "classified",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Hausse de 8 % des salaires",
+       "kind": "Programme",
+       "date": "10 oct. 2026",
+       "doc": "Projet économie et travail · Debout la France, 10 oct. 2026 · programme"
+      },
+      {
+       "title": "Baisse de 40 centimes du prix des carburants",
+       "kind": "Programme",
+       "date": "10 oct. 2026",
+       "doc": "Projet économie et travail · Debout la France, 10 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Maintien de l'âge de départ et de la durée de cotisation",
+       "kind": "Programme",
+       "date": "5 févr. 2024",
+       "doc": "Projet retraites · Debout la France, 5 févr. 2024 · programme"
+      },
+      {
+       "title": "Pensions de retraite indexées au minimum sur l'inflation",
+       "kind": "Programme",
+       "date": "5 févr. 2024",
+       "doc": "Projet retraites · Debout la France, 5 févr. 2024 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Suppression des régularisations d'étrangers en situation irrégulière",
+       "kind": "Programme",
+       "date": "3 mars 2026",
+       "doc": "Projet immigration · Debout la France, 3 mars 2026 · programme"
+      },
+      {
+       "title": "Suppression du droit du sol par référendum",
+       "kind": "Programme",
+       "date": "3 mars 2026",
+       "doc": "Projet immigration · Debout la France, 3 mars 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "4 Md€ de soutien aux renouvelables redirigés",
+       "kind": "Programme",
+       "date": "29 oct. 2025",
+       "doc": "Projet environnement et énergie · Debout la France, 29 oct. 2025 · programme"
+      },
+      {
+       "title": "Suppression des aides de l'État à l'éolien et au solaire",
+       "kind": "Programme",
+       "date": "10 oct. 2026",
+       "doc": "Projet économie et travail · Debout la France, 10 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 5,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Construction accélérée des EPR2 et des petits réacteurs modulaires",
+       "kind": "Programme",
+       "date": "10 oct. 2026",
+       "doc": "Projet économie et travail · Debout la France, 10 oct. 2026 · programme"
+      },
+      {
+       "title": "Part du nucléaire d'au moins 70 % de l'électricité",
+       "kind": "Programme",
+       "date": "29 oct. 2025",
+       "doc": "Projet environnement et énergie · Debout la France, 29 oct. 2025 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 2.7,
+     "scores": [
+      0,
+      0.96,
+      2.16,
+      2.64
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Primauté du droit français sur le droit européen",
+       "kind": "Programme",
+       "date": "20 oct. 2026",
+       "doc": "Communiqué de presse : 20 mesures chocs pour rétablir l’ordre et défendre la justice sociale. · Debout la France, 20 oct. 2026 · programme"
+      },
+      {
+       "title": "Référendum sur le maintien dans l'Union européenne",
+       "kind": "Programme",
+       "date": "5 oct. 2026",
+       "doc": "Projet affaires européennes · Debout la France, 5 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 7,
+     "documented": true,
+     "stance": 2.8,
+     "scores": [
+      0,
+      0.84,
+      2.04,
+      2.76
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "10 000 policiers et gendarmes supplémentaires",
+       "kind": "Programme",
+       "date": "16 févr. 2026",
+       "doc": "Projet sécurité · Debout la France, 16 févr. 2026 · programme"
+      },
+      {
+       "title": "Abrogation de la loi du 23 mars 2019 sur les courtes peines",
+       "kind": "Programme",
+       "date": "12 oct. 2026",
+       "doc": "Projet justice · Debout la France, 12 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 8,
+     "documented": true,
+     "stance": 1.8,
+     "scores": [
+      0.84,
+      2.04,
+      2.76,
+      1.56
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Impôt sur les très grandes fortunes",
+       "kind": "Programme",
+       "date": "10 oct. 2026",
+       "doc": "Projet économie et travail · Debout la France, 10 oct. 2026 · programme"
+      },
+      {
+       "title": "Suppression des droits de succession sur la résidence principale",
+       "kind": "Programme",
+       "date": "30 sept. 2026",
+       "doc": "Projet logement · Debout la France, 30 sept. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 1.8,
+     "scores": [
+      0.84,
+      2.04,
+      2.76,
+      1.56
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "130 Md€ d'économies",
+       "kind": "Programme",
+       "date": "10 oct. 2026",
+       "doc": "Projet économie et travail · Debout la France, 10 oct. 2026 · programme"
+      },
+      {
+       "title": "Suppression progressive d'agences de l'État",
+       "kind": "Programme",
+       "date": "10 oct. 2026",
+       "doc": "Projet économie et travail · Debout la France, 10 oct. 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "high",
+     "needs_verification": false,
+     "measures": [
+      {
+       "title": "Référendum d'initiative citoyenne à un million de signataires",
+       "kind": "Programme",
+       "date": "9 juin 2026",
+       "doc": "Refonder et moraliser notre démocratie · Debout la France, 9 juin 2026 · programme"
+      },
+      {
+       "title": "Assemblée nationale réduite à 500 députés",
+       "kind": "Programme",
+       "date": "9 juin 2026",
+       "doc": "Refonder et moraliser notre démocratie · Debout la France, 9 juin 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/dupontaignan"
+    }
+   ]
+  },
+  "becht": {
+   "name": "Olivier Becht",
+   "party": "Sans étiquette (« extrême centre »)",
+   "documented_count": 4,
+   "tier": "joker",
+   "cells": [
+    {
+     "q": 1,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Plan sur vingt ans fondé sur les carburants de synthèse",
+       "kind": "Déclaration",
+       "date": "24 sept. 2026",
+       "doc": "Présidentielle 2027 : l’ancien ministre Olivier Becht annonce sa candidature · Entrevue, 24 sept. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/becht"
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 0.8,
+     "scores": [
+      2.04,
+      2.76,
+      1.56,
+      0.36
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "« Noyau dur » européen de six à huit États",
+       "kind": "Déclaration",
+       "date": "11 oct. 2026",
+       "doc": "Olivier Becht : \"Je suis candidat à l’élection présidentielle\" · Sud Radio, 11 oct. 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/becht"
+    },
+    {
+     "q": 7,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 8,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 9,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Gestion locale des enseignants et équipes composées par les chefs d'établissement",
+       "kind": "Déclaration",
+       "date": "11 oct. 2026",
+       "doc": "Olivier Becht : \"Je suis candidat à l’élection présidentielle\" · Sud Radio, 11 oct. 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/becht"
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 1.5,
+     "scores": [
+      1.2,
+      2.4,
+      2.4,
+      1.2
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Organisation plus fédérale de l'État",
+       "kind": "Déclaration",
+       "date": "11 oct. 2026",
+       "doc": "Olivier Becht : \"Je suis candidat à l’élection présidentielle\" · Sud Radio, 11 oct. 2026 · entretien"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/becht"
+    }
+   ]
+  },
+  "batho": {
+   "name": "Delphine Batho",
+   "party": "Génération écologie",
+   "documented_count": 2,
+   "tier": "joker",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 1.3,
+     "scores": [
+      1.44,
+      2.64,
+      2.16,
+      0.96
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Aides ciblées versées automatiquement lors des hausses du prix des carburants",
+       "kind": "Déclaration",
+       "date": "10 avr. 2026",
+       "doc": "Prix de l’essence à la pompe : l’urgence d’agir ! · Génération écologie, 10 avr. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/batho"
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 4,
+     "documented": true,
+     "stance": 0.5,
+     "scores": [
+      2.4,
+      2.4,
+      1.2,
+      0
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Maintien du Fonds vert et de l'ADEME",
+       "kind": "Déclaration",
+       "date": "29 mai 2026",
+       "doc": "L’INTERVIEW Delphine Batho : « Nous sommes dans une situation d’insécurité climatique qui nous concerne tous » · Objectif Sud, 29 mai 2026 · entretien"
+      },
+      {
+       "title": "Plan d'urgence pour la résilience face au changement climatique",
+       "kind": "Déclaration",
+       "date": "9 juil. 2026",
+       "doc": "Rapport du Haut conseil pour le climat : un indispensable électrochoc · Génération écologie, 9 juil. 2026 · discours"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/batho"
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 7,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 8,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 9,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 10,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    }
+   ]
+  },
+  "riner": {
+   "name": "Teddy Riner",
+   "party": "Sans étiquette (« La France qu'on veut »)",
+   "documented_count": 2,
+   "tier": "joker",
+   "cells": [
+    {
+     "q": 1,
+     "documented": true,
+     "stance": 2,
+     "scores": [
+      0.6,
+      1.8,
+      3,
+      1.8
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Hausse du salaire net par des allégements de charges",
+       "kind": "Déclaration",
+       "date": "9 nov. 2026",
+       "doc": "Des tatamis à l'Elysée ? Teddy Riner annonce sa candidature à la présidentielle · La DH (AFP), 9 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/riner"
+    },
+    {
+     "q": 2,
+     "documented": true,
+     "stance": 2.2,
+     "scores": [
+      0.36,
+      1.56,
+      2.76,
+      2.04
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Réforme des retraites avec maintien de la répartition, sans exclure une part de capitalisation",
+       "kind": "Déclaration",
+       "date": "9 nov. 2026",
+       "doc": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle? · LCP, 10 nov. 2026 · presse"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/riner"
+    },
+    {
+     "q": 3,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 7,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 8,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 9,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 10,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    }
+   ]
+  },
+  "asselineau": {
+   "name": "François Asselineau",
+   "party": "Union populaire républicaine",
+   "documented_count": 3,
+   "tier": "joker",
+   "cells": [
+    {
+     "q": 1,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": true,
+     "stance": 2.5,
+     "scores": [
+      0,
+      1.2,
+      2.4,
+      2.4
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Référendum sur l'immigration",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Nos fondamentaux · Union populaire républicaine · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/asselineau"
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Rétablissement du contrôle des mouvements de capitaux",
+       "kind": "Déclaration",
+       "date": "7 juil. 2026",
+       "doc": "François Asselineau invité de L.-A. Michelet sur TV Finance – 07/07/2026 · UPR, 7 juil. 2026 · entretien"
+      },
+      {
+       "title": "Sortie de l'euro",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Nos fondamentaux · Union populaire républicaine · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/asselineau"
+    },
+    {
+     "q": 7,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 8,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 9,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Référendum d'initiative citoyenne",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Nos fondamentaux · Union populaire républicaine · programme"
+      },
+      {
+       "title": "Reconnaissance du vote blanc",
+       "kind": "Programme",
+       "date": "19 oct. 2026",
+       "doc": "Nos fondamentaux · Union populaire républicaine · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/asselineau"
+    }
+   ]
+  },
+  "lalanne": {
+   "name": "Francis Lalanne",
+   "party": "France Libre",
+   "documented_count": 2,
+   "tier": "joker",
+   "cells": [
+    {
+     "q": 1,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": true,
+     "stance": 3,
+     "scores": [
+      0,
+      0.6,
+      1.8,
+      3
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Retour au franc",
+       "kind": "Programme",
+       "date": "20 août 2026",
+       "doc": "Le Programme 2027 — Lalanne 2027, pour une France libre (page archivée le 20 août 2026) · Site de campagne de Francis Lalanne, 20 août 2026 · programme"
+      },
+      {
+       "title": "Sortie de l'Union européenne (« Frexit organisé »)",
+       "kind": "Programme",
+       "date": "20 août 2026",
+       "doc": "Le Programme 2027 — Lalanne 2027, pour une France libre (page archivée le 20 août 2026) · Site de campagne de Francis Lalanne, 20 août 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lalanne"
+    },
+    {
+     "q": 7,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 8,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 9,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 1,
+     "scores": [
+      1.8,
+      3,
+      1.8,
+      0.6
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Référendum d'initiative citoyenne en toutes matières",
+       "kind": "Programme",
+       "date": "20 août 2026",
+       "doc": "Le Programme 2027 — Lalanne 2027, pour une France libre (page archivée le 20 août 2026) · Site de campagne de Francis Lalanne, 20 août 2026 · programme"
+      },
+      {
+       "title": "Interdiction constitutionnelle de toute discrimination fondée sur le statut médical",
+       "kind": "Programme",
+       "date": "20 août 2026",
+       "doc": "Le Programme 2027 — Lalanne 2027, pour une France libre (page archivée le 20 août 2026) · Site de campagne de Francis Lalanne, 20 août 2026 · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/lalanne"
+    }
+   ]
+  },
+  "markovic": {
+   "name": "Mira Markovic",
+   "party": "Parti animaliste",
+   "documented_count": 0,
+   "tier": "joker",
+   "cells": [
+    {
+     "q": 1,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 7,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 8,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 9,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 10,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    }
+   ]
+  },
+  "durif": {
+   "name": "Sylvain Durif",
+   "party": "Sans étiquette",
+   "documented_count": 1,
+   "tier": "joker",
+   "cells": [
+    {
+     "q": 1,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 2,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 3,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 4,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 5,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 6,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 7,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 8,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 9,
+     "documented": false,
+     "stance": null,
+     "scores": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ]
+    },
+    {
+     "q": 10,
+     "documented": true,
+     "stance": 2.8,
+     "scores": [
+      0,
+      0.84,
+      2.04,
+      2.76
+     ],
+     "confidence": "low",
+     "needs_verification": true,
+     "measures": [
+      {
+       "title": "Transition de la République vers la monarchie",
+       "kind": "Programme",
+       "date": "15 sept. 2026",
+       "doc": "Sylvain-Pierre Durif · Candidat à l'élection présidentielle de 2027 · Site de campagne de Sylvain Durif · programme"
+      }
+     ],
+     "source_url": "https://presitracker2027.fr/candidats/durif"
+    }
+   ]
+  }
+ }
+}

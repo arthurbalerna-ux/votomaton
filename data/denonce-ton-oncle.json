@@ -1,0 +1,13 @@
+{
+  "note": "Format 'Dénonce ton oncle' : on envoie à un ami (ou à la famille) une carte drôle sur un proche consentant. Case de consentement obligatoire, formulée avec humour. La carte ne montre pas la photo du proche par défaut (mascotte). Jamais de personnalité publique ou de célébrité.",
+  "consent_checkbox": "Mon oncle est au courant et il est partant (il a ri, c'est bon signe).",
+  "card_templates": [
+    "AVIS DE RECHERCHE : {alias} — suspecté(e) de voter à {pct} % pour {cand}. Récompense : une part de bûche.",
+    "SIGNALEMENT OFFICIEL : {alias} a été vu(e) en train de défendre {cand} pendant le fromage.",
+    "{alias} : {pct} % {cand}. On ne juge pas. On partage.",
+    "Alerte famille : {alias} a rejoint la tribu {tribe}. Prévenez la grand-mère.",
+    "{alias}, selon le laboratoire Votomaton : {roast}"
+  ],
+  "share_caption": "Je dénonce {alias} 🕵️ 100 % parodique, il/elle est au courant",
+  "blocked_rule": "Le champ 'alias' refuse les noms de personnalités politiques, d'élus, de candidats et de célébrités (liste bannedAliases.ts) et affiche : « On ne dénonce que les gens de la famille. Les stars, elles, ont des avocats. »"
+}

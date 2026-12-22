@@ -1,0 +1,36 @@
+{
+  "note": "Duel de clashs : deux amis s'envoient des clashs (textes) via un lien. Chaque clash est choisi dans une liste pré-écrite ; pas de texte libre en V1 (pas d'UGC, donc pas de modération lourde).",
+  "intro": "Choisis ton arme. Ton adversaire va répondre. Le perdant fait la vaisselle.",
+  "rounds": 3,
+  "scoring": "Chaque clash rapporte des points selon sa 'méchanceté' (1 à 3) ; le joueur qui a le plus de points gagne. Bonus si l'adversaire répond en moins de 10 s.",
+  "clashes": [
+    "Ton avis politique change selon la personne qui paie l'addition.",
+    "Tu as déjà voté blanc pour ne pas choisir entre deux desserts.",
+    "Ton programme, c'est : apéro, sieste, apéro.",
+    "Tu défends tes idées comme tu défends ta place sur le canapé : en dormant.",
+    "Tu es le seul à avoir une opinion sur la température du four.",
+    "Tu changes de camp dès que le dessert arrive.",
+    "Ton débat préféré, c'est celui où tu as raison tout seul.",
+    "Tu as une conviction par jour, et tu la perds avant midi.",
+    "Tu parles de révolution, mais tu as peur du micro-ondes.",
+    "Tu as déjà fait un discours pour éviter de faire la vaisselle.",
+    "Ton sens politique est aussi fiable que ton sens de l'orientation.",
+    "Tu es centriste même quand tu choisis ta chaussette.",
+    "Tu as un avis sur tout, sauf sur ce que tu vas manger.",
+    "Tu fais des promesses de campagne pour une part de bûche.",
+    "Tu as perdu un débat contre ton GPS.",
+    "Tu es le genre à dire 'je ne suis pas fâché' en claquant la porte.",
+    "Ton charisme est en option, et tu ne l'as pas prise.",
+    "Tu as déjà voté pour quelqu'un parce qu'il avait un bon pull."
+  ],
+  "replies": [
+    "Et toi, tu as déjà applaudi un grille-pain.",
+    "Dit celui qui a mis du ketchup sur la bûche.",
+    "Tu parles, mais ton chat a plus d'abonnés que toi.",
+    "Au moins, moi, je sais où est ma télécommande.",
+    "Tu as raison. Ça arrive une fois par an.",
+    "Je note. Je garde. Je ressors ça au Nouvel An."
+  ],
+  "share_caption": "Je t'ai clashé sur Votomaton. À toi de répondre 🔥 100 % parodique",
+  "rule": "Clashs pré-écrits uniquement ; relecture humaine ; aucune moquerie sur physique, origine, religion, sexualité, handicap. Pas de nom de personnalité dans les clashs."
+}
